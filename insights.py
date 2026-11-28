@@ -39,7 +39,7 @@ def connect(cfg, prefer='ig'):
     """İstatistik izni (instagram_business_manage_insights) Instagram ile giriş token'ında olduğu için önce IG_TOKEN denenir."""
     version = cfg.get('api_version', 'v24.0')
     fb_token = os.environ.get('FB_TOKEN', '').strip()
-    token = os.environ.get('IG_TOKEN', '').strip()
+    token = (os.environ.get('IG_TOKEN_LIVE') or os.environ.get('IG_TOKEN', '')).strip()   # önbellekteki güncel token önce
     if prefer == 'fb':
         token, fb_token = '', fb_token
     if token and prefer == 'ig':

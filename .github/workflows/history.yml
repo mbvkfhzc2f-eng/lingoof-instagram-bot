@@ -13,6 +13,18 @@ jobs:
     timeout-minutes: 10
     steps:
       - uses: actions/checkout@v5
+      - name: Güncel Instagram token'ı (önbellek)
+        uses: actions/cache/restore@v4
+        with:
+          path: .igtok
+          key: igtok-${{ github.run_id }}
+          restore-keys: igtok-
+
+      - name: Token'ı aç
+        env:
+          IG_TOKEN: ${{ secrets.IG_TOKEN }}
+        run: python3 token_store.py load
+
       - name: Geçmişi listele
         env:
           IG_TOKEN: ${{ secrets.IG_TOKEN }}

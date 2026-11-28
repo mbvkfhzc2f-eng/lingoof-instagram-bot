@@ -313,7 +313,7 @@ def main():
     state = load('state.json', {'posted': {}, 'skipped': []})
     posts = load('posts.json', [])
     mode = (os.environ.get('MODE') or 'post').strip().lower()
-    token = os.environ.get('IG_TOKEN', '').strip()
+    token = (os.environ.get('IG_TOKEN_LIVE') or os.environ.get('IG_TOKEN', '')).strip()   # önbellekteki güncel token önce
     fb_token = os.environ.get('FB_TOKEN', '').strip()
     now = datetime.now(TZ)
     timeout = int(cfg.get('video_timeout_seconds', 600))

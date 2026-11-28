@@ -9,3 +9,5 @@ studio/out/
 studio/tmp/
 studio/node_modules/
 __pycache__/
+# Actions önbelleğindeki şifreli Instagram token'ı (token_store.py); depoya girmez
+.igtok/

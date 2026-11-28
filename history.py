@@ -19,7 +19,7 @@ FIELDS = 'id,caption,media_type,media_product_type,timestamp,permalink,thumbnail
 
 
 def main():
-    token = os.environ.get('IG_TOKEN', '').strip()
+    token = (os.environ.get('IG_TOKEN_LIVE') or os.environ.get('IG_TOKEN', '')).strip()   # önbellekteki güncel token önce
     if not token:
         sys.exit('IG_TOKEN tanımlı değil.')
     cfg = load('config.json', {})

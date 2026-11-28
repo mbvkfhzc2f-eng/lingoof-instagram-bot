@@ -28,8 +28,17 @@ Plandaki (`posts.json`) reels ve carousel'leri Türkiye saatiyle, takvimdeki saa
 
 **6. Geçmişi tara.** **Actions › Instagram geçmişini tara › Run workflow**. Hesaptaki tüm gönderiler `history.md` dosyasına yazılır; hangi hazır videonun daha önce paylaşıldığı buradan çıkarılır.
 
-## İsteğe bağlı: GH_PAT
-Meta yenilemede yeni bir token verirse botun onu kendisi kaydedebilmesi için GitHub › Settings › Developer settings › Fine-grained tokens yolundan yalnızca bu depoya yetkili, *Secrets: Read and write* izinli bir token oluştur ve `GH_PAT` adıyla secret olarak ekle.
+## Token'ların canlı kalması
+**Actions › Instagram token yenileme** üç günde bir çalışır. Meta her yenilemede yeni bir Instagram token'ı (60 gün) verir;
+`token_store.py` onu IG_TOKEN secret'ından türetilen anahtarla AES-256 ile şifreleyip GitHub Actions önbelleğine yazar.
+Paylaşım, istatistik ve geçmiş iş akışları güncel token'ı oradan açar; önbellekte yoksa ya da açılamazsa IG_TOKEN secret'ı
+kullanılır. Token'lar günlüklerde görünmez, şifreli dosya depoya girmez. GH_PAT gerekmez; eklenirse secret da güncellenir.
+
+Aynı iş akışı FB_TOKEN'ın geçerliliğini ve kalan süresini yazar; 14 günden az kalınca uyarı verir. Facebook token'ı bitse de
+paylaşım Instagram token'ıyla sürer, yalnızca lisanslı müzik eklenemez (kendi fon müziğimizle olan sürüm gider).
+
+Önbellek 7 gün hiç kullanılmazsa GitHub siler; bot her 15 dakikada okuduğu için bu ancak tüm iş akışları uzun süre kapalı
+kalırsa olur. O zaman README'deki adımla yeni token üretip IG_TOKEN'ı güncellemek yeterli.
 
 ## Durdurmak
 **Actions › Instagram paylaşımı › ⋯ › Disable workflow**. Tekrar açınca plan kaldığı yerden devam eder; saati 6 saatten fazla geçenler atlanır.
