@@ -1,0 +1,33 @@
+[
+ {
+  "id": "th-baslangic",
+  "badge": "BURADAN BAŞLA",
+  "title": "Her gün kısa,<br><em>Türkçe açıklamalı</em><br>İngilizce",
+  "title_size": 66,
+  "goof": "goof_wave",
+  "footer": "Takip et · Hata yap. Düzelt. Devam et.",
+  "rows": [
+   {
+    "en": "09:00 · Günün cümlesi",
+    "tr": "Gerçek hayattan bir sahne ve soru"
+   },
+   {
+    "en": "11:00 · Bunu biliyor muydun?",
+    "tr": "Şaşırtan bilgiler ve kaydedilecek kartlar"
+   },
+   {
+    "en": "13:00 · Goof videosu",
+    "tr": "Bir hatayı düzelt, doğrusunu öğren"
+   },
+   {
+    "en": "18:00 · Soru ve mini test",
+    "tr": "Cevabını yorumlara yaz, birlikte bakalım"
+   },
+   {
+    "en": "21:00 · Akşam notu",
+    "tr": "Günün kalıbı, pazar akşamı haftanın özeti"
+   }
+  ],
+  "list_y": 414
+ }
+]

@@ -1,0 +1,187 @@
+[
+ {
+  "id": "th-is",
+  "title": "İş İngilizcesi:<br><em>6 kalıp</em>",
+  "goof": "goof_proud",
+  "rows": [
+   {
+    "en": "Tell me about yourself.",
+    "tr": "Cevap sırası: şimdi, geçmiş, gelecek"
+   },
+   {
+    "en": "I hope you're doing well.",
+    "tr": "E-postaya kibar bir giriş"
+   },
+   {
+    "en": "by Friday",
+    "tr": "En geç cumaya kadar"
+   },
+   {
+    "en": "Sorry to interrupt, but…",
+    "tr": "Böldüğüm için pardon ama…"
+   },
+   {
+    "en": "I'll get back to you.",
+    "tr": "Sana dönerim"
+   },
+   {
+    "en": "Thanks for your time.",
+    "tr": "Vaktiniz için teşekkürler"
+   }
+  ],
+  "title_size": 78
+ },
+ {
+  "id": "th-dizi",
+  "title": "Dizi ve internet<br>İngilizcesi: <em>7 ifade</em>",
+  "title_size": 76,
+  "goof": "goof_hype",
+  "rows": [
+   {
+    "en": "I'm on my way!",
+    "tr": "Yoldayım!"
+   },
+   {
+    "en": "Never mind.",
+    "tr": "Boş ver."
+   },
+   {
+    "en": "No way!",
+    "tr": "Yok artık!"
+   },
+   {
+    "en": "No spoilers, please!",
+    "tr": "Sonunu söyleme lütfen!"
+   },
+   {
+    "en": "binge-watch",
+    "tr": "bölümleri art arda izlemek"
+   },
+   {
+    "en": "That's a red flag.",
+    "tr": "Bu bir tehlike işareti."
+   },
+   {
+    "en": "I can't wait!",
+    "tr": "Sabırsızlanıyorum!"
+   }
+  ]
+ },
+ {
+  "id": "th-yil",
+  "badge": "YILIN ÖZETİ",
+  "title": "2026'nın<br><em>9 cümlesi</em>",
+  "goof": "goof_celebrate",
+  "rows": [
+   {
+    "en": "Could you say that again?",
+    "tr": "Tekrar eder misin?"
+   },
+   {
+    "en": "Tell me about yourself.",
+    "tr": "Kendinden bahset."
+   },
+   {
+    "en": "I'll get back to you.",
+    "tr": "Sana dönüş yaparım."
+   },
+   {
+    "en": "Sorry, I was on mute.",
+    "tr": "Mikrofonum kapalıydı."
+   },
+   {
+    "en": "I'm down!",
+    "tr": "Varım!"
+   },
+   {
+    "en": "I'm good, thanks!",
+    "tr": "Gerek yok, sağ ol!"
+   },
+   {
+    "en": "Knock on wood!",
+    "tr": "Nazar değmesin!"
+   },
+   {
+    "en": "No spoilers!",
+    "tr": "Sonunu söyleme!"
+   },
+   {
+    "en": "Spill the tea!",
+    "tr": "Anlat bakalım!"
+   }
+  ],
+  "title_size": 78
+ },
+ {
+  "id": "th-guncel",
+  "title": "2026'nın İngilizcesi:<br><em>7 ifade</em>",
+  "title_size": 76,
+  "goof": "goof_hype",
+  "rows": [
+   {
+    "en": "lowkey",
+    "tr": "içten içe, belli etmeden"
+   },
+   {
+    "en": "Spill the tea!",
+    "tr": "Anlat, dedikoduyu dök!"
+   },
+   {
+    "en": "Let him cook!",
+    "tr": "Bırakın yapsın, işini biliyor!"
+   },
+   {
+    "en": "Bet.",
+    "tr": "Tamam, anlaştık."
+   },
+   {
+    "en": "the ick",
+    "tr": "ani soğuma"
+   },
+   {
+    "en": "It's not that deep.",
+    "tr": "Abartma, o kadar önemli değil."
+   },
+   {
+    "en": "NPC",
+    "tr": "robot gibi davranan"
+   }
+  ]
+ },
+ {
+  "id": "th-erasmus",
+  "title": "Erasmus İngilizcesi:<br><em>7 cümle</em>",
+  "title_size": 76,
+  "goof": "goof_wave",
+  "rows": [
+   {
+    "en": "I am applying for… because…",
+    "tr": "Niyet mektubu açılışı"
+   },
+   {
+    "en": "learning agreement",
+    "tr": "öğrenim anlaşması"
+   },
+   {
+    "en": "Dear Professor Smith,",
+    "tr": "“Hello teacher” değil"
+   },
+   {
+    "en": "office hours",
+    "tr": "hocanın soru saatleri"
+   },
+   {
+    "en": "Are bills included?",
+    "tr": "Faturalar dâhil mi?"
+   },
+   {
+    "en": "resit",
+    "tr": "bütünleme (İngiltere)"
+   },
+   {
+    "en": "Help yourself!",
+    "tr": "Buyrun, çekinmeyin!"
+   }
+  ]
+ }
+]

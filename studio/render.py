@@ -448,7 +448,7 @@ def t_nasil(s):
         for i, o in enumerate(opts))
     inner = (f'<div class="hook" id="hook" data-min="96" style="--hs:{s.get("hook_size", 112)}px">{s["hook"]}</div>'
              f'<div class="row" id="lrow" style="justify-content:space-between;align-items:center">'
-             f'<div class="literal ess" id="lit" data-min="52" style="margin-left:14px"><div class="label err" data-min="32">KELİMESİ KELİMESİNE</div><div><span class="lt">{esc(s["literal"])}</span></div></div>'
+             f'<div class="literal ess" id="lit" data-min="52" style="margin-left:14px"><div class="label err" data-min="32">{esc(s.get("lit_label", "KELİMESİ KELİMESİNE"))}</div><div><span class="lt">{esc(s["literal"])}</span></div></div>'
              f'{goof(na, 370, "goofa", "margin-right:-50px")}</div>'
              f'<div id="list" style="display:flex;flex-direction:column;row-gap:18px;margin-right:78px">{cards}</div>'
              f'<div class="row" id="brow" style="align-items:center">{goof(nb, 330, "goofb", "margin-left:-60px")}'
@@ -471,7 +471,7 @@ def t_nasil(s):
     cues = [(0.02, sfx.pop2(0.9, 0.42)), (T_X, sfx.buzz2(0.32)), (r3(T_LIST - 0.05), sfx.whoosh2(0.3, 0.18))]
     cues += [(r3(t + 6 * F), sfx.pop2(1.0 + 0.12 * i, 0.4)) for i, t in enumerate(t_in)]
     cues += [(r3(T_CTA + 6 * F), sfx.chime(0.36)), (r3(T_BACK - 0.05), sfx.whoosh2(0.35, 0.18, up=False))]
-    teaser = (f'<div class="literal" style="display:inline-block"><div class="label err">KELİMESİ KELİMESİNE</div>'
+    teaser = (f'<div class="literal" style="display:inline-block"><div class="label err">{esc(s.get("lit_label", "KELİMESİ KELİMESİNE"))}</div>'
               f'<div><span class="lt">{esc(s["literal"])}</span></div></div>')
     cover = cover_html(theme, s.get('badge', 'TÜRKÇE → İNGİLİZCE'), s.get('cover', plain(s['hook'])), teaser, 'goof_oops')
     return Reel(body, script, dur, cues, theme, t_in[0] + 0.2, cover, dips=[t_in[0]], f0=('#hook', '#goofa', '#lit'))
@@ -497,8 +497,8 @@ def t_vs(s):
     for i, r in enumerate(rounds):
         rhtml += (f'<div id="rd{i}" style="display:flex;flex-direction:column;row-gap:18px;margin-right:78px">'
                   f'<div class="h1 ess" data-min="60" style="font-size:calc(var(--k) * 80px)">{r["ctx"]}</div>'
-                  f'<div class="vs tr ess" id="tr{i}" data-min="52"><div class="label err" data-min="32">TÜRK USULÜ</div><div class="ph">{esc(r["tr"])}</div></div>'
-                  f'<div class="vs na ess" id="na{i}" data-min="52"><div class="label" data-min="32">NATIVE</div><div class="ph">{esc(r["na"])}</div></div></div>')
+                  f'<div class="vs tr ess" id="tr{i}" data-min="52"><div class="label err" data-min="32">{esc(s.get("tr_label", "TÜRK USULÜ"))}</div><div class="ph">{esc(r["tr"])}</div></div>'
+                  f'<div class="vs na ess" id="na{i}" data-min="52"><div class="label" data-min="32">{esc(s.get("na_label", "NATIVE"))}</div><div class="ph">{esc(r["na"])}</div></div></div>')
     inner = (f'<div class="row" id="hrow" style="justify-content:space-between;align-items:center">'
              f'<div class="hook" id="hook" data-min="96" style="--hs:{s.get("hook_size", 112)}px">{s.get("hook", "Türk usulü<br>vs <em>native</em>")}</div>'
              f'{goof(names, 380, style="margin-right:-50px")}</div>'
@@ -520,8 +520,8 @@ def t_vs(s):
         cues += [(r3(t0[i] + 0.6), sfx.buzz2(0.22) if i == 0 else sfx.tick2(0.25, i)), (r3(t_na[i] + 6 * F), sfx.chime(0.36))]
     cues.append((r3(T_BACK - 0.05), sfx.whoosh2(0.35, 0.18, up=False)))
     r0 = rounds[0]
-    teaser = (f'<div class="vs tr" style="margin-bottom:18px"><div class="label err">TÜRK USULÜ</div><div class="ph">{esc(r0["tr"])}</div></div>'
-              f'<div class="vs na"><div class="label">NATIVE</div><div class="ph">?</div></div>')
+    teaser = (f'<div class="vs tr" style="margin-bottom:18px"><div class="label err">{esc(s.get("tr_label", "TÜRK USULÜ"))}</div><div class="ph">{esc(r0["tr"])}</div></div>'
+              f'<div class="vs na"><div class="label">{esc(s.get("na_label", "NATIVE"))}</div><div class="ph">?</div></div>')
     cover = cover_html(theme, s.get('badge', 'TÜRK USULÜ vs NATIVE'), s.get('cover', plain(s.get('hook', 'Türk usulü vs native'))), teaser, 'goof_laugh')
     return Reel(body, script, dur, cues, theme, t_na[0] + 0.2, cover, dips=t_na[:1], f0=('#hook', '#goof', '#rd0'))
 

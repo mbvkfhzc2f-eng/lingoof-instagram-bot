@@ -6,6 +6,7 @@ Plandaki (`posts.json`) reels ve carousel'leri Türkiye saatiyle, takvimdeki saa
 - Aynı gönderi iki kez gitmez. Saati 6 saatten fazla geçen gönderi atlanır ve `state.json` içindeki `missed` listesine yazılır, sonra takvime yeniden yerleştirilir.
 - Bir gönderi 3 kez hata verirse atlanır. Her hata GitHub'da kırmızı uyarı olarak görünür ve sana e-posta gelir.
 - Token üç günde bir otomatik yenilenir.
+- **İçerik:** `ICERIK_STANDARDI.md` bağlayıcıdır. 29 Kasım–31 Aralık planı (`studio/plans/guncel.py`, 32 Reels + 14 carousel) klasik örnekler yerine 2026'nın gerçek İngilizcesini, Work & Travel 2027 ve Erasmus 2027–28 süreçlerini, online ders/iş İngilizcesini ve Türkçeden gelen modern hataları anlatır; eski Aralık gönderileri (#103–148) `hold` durumunda.
 
 ## Kurulum (bir kerelik)
 

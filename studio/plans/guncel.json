@@ -1,0 +1,1349 @@
+[
+ {
+  "id": "g01-quiz-mogging",
+  "template": "quiz",
+  "badge": "YILIN KELİMESİ 2026",
+  "hook": "‘Mogging’<br><em>ne demek?</em>",
+  "options": [
+   "Birini gölgede bırakmak",
+   "Birini soymak"
+  ],
+  "answer": 0,
+  "explain": "<b>mogging</b> = birini gölgede bırakmak. Collins'in 2026 kelimesi.",
+  "cover": "‘Mogging’<br><em>ne demek?</em>",
+  "kind": "reels"
+ },
+ {
+  "id": "g02-pov-mulakat",
+  "template": "pov",
+  "hook": "POV: Work & Travel<br><em>mülakatındasın</em>",
+  "hook_size": 96,
+  "them_name": "İŞVEREN · ZOOM",
+  "them_avatar": "char_role_a",
+  "them": "So, tell me about yourself.",
+  "wrong_tag": "EZBER CEVAP",
+  "wrong": "My name is Ece. I'm 21.",
+  "right_tag": "DOĞAL CEVAP",
+  "right": "I study tourism and love teamwork!",
+  "explain": "Ne yaptığını ve <b>neden uygun</b> olduğunu anlat.",
+  "cover": "Mülakatta<br><em>ilk cümle</em>",
+  "kind": "reels"
+ },
+ {
+  "id": "g03-quiz-cooked",
+  "template": "quiz",
+  "hook": "‘I'm cooked’<br><em>ne demek?</em>",
+  "options": [
+   "Yemek yaptım.",
+   "Yandım, işim bitti."
+  ],
+  "answer": 1,
+  "explain": "<b>I'm cooked</b> = yandım, işim bitti. Sınav sabahı çok duyarsın.",
+  "cover": "‘I'm cooked’<br><em>ne demek?</em>",
+  "kind": "reels"
+ },
+ {
+  "id": "g04-urun-mute",
+  "template": "urun",
+  "hook": "Yanlış seç.<br><em>Goof açıklasın.</em>",
+  "sentence": "Sorry, you're <span class='blank'></span> mute!",
+  "options": [
+   "on",
+   "in",
+   "at"
+  ],
+  "pick": 1,
+  "right": 0,
+  "fix": "Sorry, you're <b style='color:var(--ok-l)'>on</b> mute!",
+  "explain": "Mikrofon kapalıysa: <b>on mute</b>. Dilsiz demek değil!",
+  "scene": "scene_internet",
+  "cover": "Toplantıda<br><em>‘on mute’</em>",
+  "kind": "reels"
+ },
+ {
+  "id": "g05-nasil-nazar",
+  "template": "nasil",
+  "hook": "‘Nazar değmesin’<br><em>nasıl denir?</em>",
+  "literal": "Let the evil eye not touch!",
+  "options": [
+   {
+    "en": "Knock on wood!",
+    "tr": "ABD'de"
+   },
+   {
+    "en": "Touch wood!",
+    "tr": "İngiltere'de"
+   },
+   {
+    "en": "Don't jinx it!",
+    "tr": "Uğursuzluk getirme!"
+   }
+  ],
+  "cover": "‘Nazar değmesin’<br><em>nasıl denir?</em>",
+  "kind": "reels"
+ },
+ {
+  "id": "g06-pov-down",
+  "template": "pov",
+  "hook": "POV: Erasmus<br><em>grup sohbeti</em>",
+  "them_name": "LEO · GRUP SOHBETİ",
+  "them_avatar": "char_leo",
+  "them": "Pizza tonight. Who's down?",
+  "wrong_tag": "YANLIŞ ANLADI",
+  "wrong": "Down? I'm upstairs in my room.",
+  "right": "I'm down! What time?",
+  "explain": "<b>I'm down</b> = varım! Davete katılmanın en doğal yolu.",
+  "cover": "‘Who's down?’<br><em>deyince</em>",
+  "kind": "reels"
+ },
+ {
+  "id": "g07-hata-return",
+  "template": "hata",
+  "hook": "İş yerinde<br><em>bunu söyleme.</em>",
+  "goof_size": 340,
+  "wrong": "I'll return you later.",
+  "fix": "I'll get back to you later.",
+  "explain": "Dönüş yaparım: <b>I'll get back to you</b>. <b>return</b> değil.",
+  "cover": "“I'll return you”<br><em>deme</em>",
+  "kind": "reels"
+ },
+ {
+  "id": "g08-quiz-imgood",
+  "template": "quiz",
+  "hook": "‘More coffee?’<br><em>‘I'm good.’</em>",
+  "options": [
+   "Evet, isterim.",
+   "Hayır, sağ ol."
+  ],
+  "answer": 1,
+  "explain": "Teklife <b>I'm good</b> = hayır, gerek yok. İstiyorsan: <b>Yes, please!</b>",
+  "cover": "‘I'm good’<br><em>evet mi, hayır mı?</em>",
+  "kind": "reels"
+ },
+ {
+  "id": "g09-pov-offline",
+  "template": "pov",
+  "hook": "POV: Teams<br><em>toplantısındasın</em>",
+  "hook_size": 100,
+  "them_name": "MÜDÜRÜN · TEAMS",
+  "them_avatar": "char_role_a",
+  "them": "Let's take this offline.",
+  "wrong_tag": "YANLIŞ ANLADI",
+  "wrong": "Okay, turning off my Wi-Fi!",
+  "right": "Sure, let's talk after the call.",
+  "explain": "<b>Take this offline</b> = bunu sonra ayrıca konuşalım.",
+  "cover": "‘Take this offline’<br><em>deyince</em>",
+  "kind": "reels"
+ },
+ {
+  "id": "g10-vs-2026",
+  "template": "vs",
+  "badge": "DERS KİTABI vs 2026",
+  "hook": "Ders kitabı<br>vs <em>2026</em>",
+  "tr_label": "DERS KİTABI",
+  "na_label": "2026",
+  "rounds": [
+   {
+    "ctx": "‘Çok iyiydi!’",
+    "tr": "It was very good.",
+    "na": "That slaps!"
+   },
+   {
+    "ctx": "‘Yalan söylüyorsun!’",
+    "tr": "You are lying.",
+    "na": "That's cap!"
+   },
+   {
+    "ctx": "‘Tam odaklandım’",
+    "tr": "I am very focused.",
+    "na": "I'm locked in."
+   }
+  ],
+  "cover": "Ders kitabı<br><em>vs 2026</em>",
+  "kind": "reels"
+ },
+ {
+  "id": "g11-hata-voice",
+  "template": "hata",
+  "hook": "Bu mesajda<br><em>2 hata</em> var.",
+  "wrong": "Let me throw you a voice.",
+  "fix": "Let me send you a voice note.",
+  "explain": "Ses atmak: <b>send a voice note</b>. <b>throw</b> değil!",
+  "cover": "‘Ses atarım’<br><em>derken dikkat</em>",
+  "kind": "reels"
+ },
+ {
+  "id": "g12-quiz-giving",
+  "template": "quiz",
+  "hook": "‘It's giving…’<br><em>ne demek?</em>",
+  "options": [
+   "…veriyor.",
+   "…havası var."
+  ],
+  "answer": 1,
+  "explain": "<b>It's giving 90s</b> = tam 90'lar havası. Kıyafet, mekân, her şey için.",
+  "cover": "‘It's giving…’<br><em>ne demek?</em>",
+  "kind": "reels"
+ },
+ {
+  "id": "g13-nasil-bittim",
+  "template": "nasil",
+  "hook": "‘Bittim’<br><em>nasıl denir?</em>",
+  "literal": "I finished!",
+  "options": [
+   {
+    "en": "I'm dead!",
+    "tr": "Gülmekten bittim"
+   },
+   {
+    "en": "I'm exhausted.",
+    "tr": "Yorgunluktan bittim"
+   },
+   {
+    "en": "I'm cooked.",
+    "tr": "Yandım, işim bitti"
+   }
+  ],
+  "cover": "‘Bittim’<br><em>nasıl denir?</em>",
+  "kind": "reels"
+ },
+ {
+  "id": "g14-pov-unc",
+  "template": "pov",
+  "badge": "POV · GEN Z",
+  "hook": "POV: Stajyer sana<br><em>‘unc’ dedi</em>",
+  "them_name": "MAYA · STAJYER",
+  "them_avatar": "char_maya",
+  "them": "Okay unc, whatever you say.",
+  "wrong_tag": "YANLIŞ ANLADI",
+  "wrong": "I'm not your uncle!",
+  "right": "Unc? I'm literally 27!",
+  "explain": "<b>unc</b> = amca; 'eski kafalı, yaşlı' diye takılmak.",
+  "cover": "Sana ‘unc’<br><em>dediler mi?</em>",
+  "kind": "reels"
+ },
+ {
+  "id": "g15-urun-experience",
+  "template": "urun",
+  "hook": "Mülakat cümlesi.<br><em>Goof düzeltsin.</em>",
+  "sentence": "I have experience <span class='blank'></span> sales.",
+  "options": [
+   "in",
+   "about",
+   "at"
+  ],
+  "pick": 1,
+  "right": 0,
+  "fix": "I have experience <b style='color:var(--ok-l)'>in</b> sales.",
+  "explain": "Deneyim alanı: <b>experience in</b>. <b>about</b> değil.",
+  "scene": "scene_career",
+  "features": [
+   "Her hata Türkçe açıklanır",
+   "Goof'la sesli prova",
+   "Work & Travel yolu"
+  ],
+  "cover": "Mülakatta<br><em>tek kelime</em>",
+  "kind": "reels"
+ },
+ {
+  "id": "g16-quiz-fobo",
+  "template": "quiz",
+  "badge": "YENİ KELİME",
+  "hook": "‘FOBO’ <em>ne demek?</em>",
+  "options": [
+   "Offline kalma korkusu",
+   "Gereksiz kalma korkusu"
+  ],
+  "answer": 1,
+  "explain": "<b>FOBO</b> = fear of becoming obsolete: yapay zekâyla gereksiz kalma korkusu.",
+  "cover": "FOMO değil,<br><em>FOBO</em>",
+  "kind": "reels"
+ },
+ {
+  "id": "g17-nasil-lafsokmak",
+  "template": "nasil",
+  "hook": "‘Laf sokmak’<br><em>nasıl denir?</em>",
+  "literal": "Insert a word!",
+  "hook_size": 100,
+  "options": [
+   {
+    "en": "She threw shade.",
+    "tr": "Bana laf soktu."
+   },
+   {
+    "en": "Was that a dig?",
+    "tr": "Laf mı soktun?"
+   },
+   {
+    "en": "No shade, but…",
+    "tr": "Alınma ama…"
+   }
+  ],
+  "cover": "‘Laf sokmak’<br><em>nasıl denir?</em>",
+  "kind": "reels"
+ },
+ {
+  "id": "g18-pov-email",
+  "template": "pov",
+  "hook": "POV: Hocandan<br><em>e-posta geldi</em>",
+  "them_name": "PROF. CARTER · E-POSTA",
+  "them_avatar": "char_role_b",
+  "them": "Per my last email, the deadline was Friday.",
+  "wrong_tag": "YANLIŞ ANLADI",
+  "wrong": "Thanks for the reminder!",
+  "right_tag": "DOĞRU CEVAP",
+  "right": "So sorry! I'll send it today.",
+  "explain": "<b>Per my last email</b> = 'zaten yazmıştım'. Kibar ama sinirli.",
+  "cover": "‘Per my last email’<br><em>gelirse</em>",
+  "kind": "reels"
+ },
+ {
+  "id": "g19-quiz-grass",
+  "template": "quiz",
+  "hook": "‘Go touch grass’<br><em>ne demek?</em>",
+  "options": [
+   "Çimlere dokun.",
+   "Ekranı bırak, dışarı çık."
+  ],
+  "answer": 1,
+  "explain": "<b>Touch grass</b> = ekrandan kafanı kaldır, dışarı çık.",
+  "cover": "‘Go touch grass’<br><em>ne demek?</em>",
+  "kind": "reels"
+ },
+ {
+  "id": "g20-hata-by",
+  "template": "hata",
+  "hook": "Teslim tarihi<br><em>yanlış gitmesin.</em>",
+  "goof_size": 340,
+  "wrong": "Can you send it until Friday?",
+  "fix": "Can you send it by Friday?",
+  "explain": "Son tarih için <b>by</b>. <b>until</b> süren işler için.",
+  "cover": "‘Cuma'ya kadar’<br><em>until mi?</em>",
+  "kind": "reels"
+ },
+ {
+  "id": "g21-nasil-gaz",
+  "template": "nasil",
+  "hook": "‘Beni gaza getir’<br><em>nasıl denir?</em>",
+  "literal": "Bring me to gas!",
+  "options": [
+   {
+    "en": "Hype me up!",
+    "tr": "Beni gaza getir!"
+   },
+   {
+    "en": "You're gassing me up!",
+    "tr": "Gaza getiriyorsun beni!"
+   },
+   {
+    "en": "I'm so hyped!",
+    "tr": "Gaza geldim!"
+   }
+  ],
+  "cover": "‘Gaza getirmek’<br><em>nasıl denir?</em>",
+  "kind": "reels"
+ },
+ {
+  "id": "g22-pov-cheers",
+  "template": "pov",
+  "hook": "POV: Londra'da<br><em>kapıyı tuttun</em>",
+  "them_name": "ALEX · İNGİLİZ",
+  "them_avatar": "char_alex",
+  "them": "Cheers!",
+  "wrong_tag": "YANLIŞ ANLADI",
+  "wrong": "Cheers? But we're not drinking!",
+  "right": "No worries!",
+  "explain": "İngiltere'de <b>Cheers!</b> çoğu zaman 'sağ ol' demek.",
+  "cover": "‘Cheers!’<br><em>deyince</em>",
+  "kind": "reels"
+ },
+ {
+  "id": "g23-hata-flatmate",
+  "template": "hata",
+  "hook": "Erasmus'ta<br><em>bunu söyleme.</em>",
+  "wrong": "I live with my home friend.",
+  "fix": "I live with my flatmate.",
+  "explain": "Ev arkadaşı: <b>flatmate</b> (İng.), <b>roommate</b> (ABD).",
+  "cover": "‘Ev arkadaşı’<br><em>home friend mi?</em>",
+  "kind": "reels"
+ },
+ {
+  "id": "g24-quiz-k",
+  "template": "quiz",
+  "hook": "Mesajına<br><em>‘k.’</em> geldi.",
+  "options": [
+   "Tamam, harika!",
+   "Tamam. (soğuk, kırgın)"
+  ],
+  "answer": 1,
+  "explain": "Tek harf <b>k.</b> çoğu zaman soğuk okunur. Sıcak hali: <b>ok!</b>",
+  "cover": "‘k.’<br><em>ne demek?</em>",
+  "kind": "reels"
+ },
+ {
+  "id": "g25-pov-vize",
+  "template": "pov",
+  "hook": "POV: Work & Travel<br><em>vize görüşmesi</em>",
+  "them_name": "KONSOLOSLUK",
+  "them_avatar": "char_role_d",
+  "them": "What will you do in the US?",
+  "wrong_tag": "PANİK CEVABI",
+  "wrong": "Ehm… I will go… work… maybe travel?",
+  "right_tag": "NET CEVAP",
+  "right": "I'll work as a lifeguard in Virginia.",
+  "explain": "Kısa ve net söyle: ne iş, nerede.",
+  "cover": "Vize görüşmesi:<br><em>ilk soru</em>",
+  "kind": "reels"
+ },
+ {
+  "id": "g26-vs-b1c1",
+  "template": "vs",
+  "badge": "SEVİYE ATLA",
+  "hook": "B1 vs <em>C1</em>",
+  "tr_label": "B1",
+  "na_label": "C1",
+  "rounds": [
+   {
+    "ctx": "‘Bence…’",
+    "tr": "I think…",
+    "na": "If you ask me…"
+   },
+   {
+    "ctx": "‘Çok önemli’",
+    "tr": "very important",
+    "na": "crucial"
+   },
+   {
+    "ctx": "‘Bilmiyorum’",
+    "tr": "I don't know.",
+    "na": "Let me double-check."
+   }
+  ],
+  "cover": "B1 mi,<br><em>C1 mi?</em>",
+  "kind": "reels"
+ },
+ {
+  "id": "g27-nasil-kiyamam",
+  "template": "nasil",
+  "hook": "‘Kıyamam’<br><em>nasıl denir?</em>",
+  "literal": "I can't mince you!",
+  "options": [
+   {
+    "en": "Aww, bless!",
+    "tr": "Tatlı bir şey görünce (İng.)"
+   },
+   {
+    "en": "Aww, poor thing!",
+    "tr": "Birine üzülünce"
+   },
+   {
+    "en": "That's so sweet!",
+    "tr": "İncelik yapılınca"
+   }
+  ],
+  "cover": "‘Kıyamam’<br><em>nasıl denir?</em>",
+  "kind": "reels"
+ },
+ {
+  "id": "g28-quiz-crashout",
+  "template": "quiz",
+  "hook": "‘Don't crash out’<br><em>ne demek?</em>",
+  "options": [
+   "Kaza yapma.",
+   "Sinirlenip olay çıkarma."
+  ],
+  "answer": 1,
+  "explain": "<b>crash out</b> = sinirden kendini kaybedip olay çıkarmak.",
+  "cover": "‘Crash out’<br><em>ne demek?</em>",
+  "kind": "reels"
+ },
+ {
+  "id": "g29-urun-available",
+  "template": "urun",
+  "hook": "Tarih söyle.<br><em>Goof baksın.</em>",
+  "sentence": "I'm available <span class='blank'></span> June 15.",
+  "options": [
+   "from",
+   "since",
+   "at"
+  ],
+  "pick": 1,
+  "right": 0,
+  "fix": "I'm available <b style='color:var(--ok-l)'>from</b> June 15.",
+  "explain": "Başlangıç tarihi: <b>from</b>. <b>since</b> değil.",
+  "scene": "scene_travel",
+  "features": [
+   "Her hata Türkçe açıklanır",
+   "Goof'la sesli prova",
+   "Work & Travel yolu"
+  ],
+  "cover": "Mülakatta<br><em>tarih söylemek</em>",
+  "kind": "reels"
+ },
+ {
+  "id": "g30-pov-sorular",
+  "template": "pov",
+  "hook": "POV: Mülakatın<br><em>son sorusu</em>",
+  "them_name": "İŞE ALIM · ZOOM",
+  "them_avatar": "char_role_c",
+  "them": "Do you have any questions for us?",
+  "wrong_tag": "FIRSATI KAÇIRDI",
+  "wrong": "No, thank you.",
+  "right_tag": "GÜÇLÜ CEVAP",
+  "right": "Yes! What does a typical day look like?",
+  "explain": "'No' deme: bir soru sor, ilgini göster.",
+  "cover": "Mülakatın<br><em>son sorusu</em>",
+  "kind": "reels"
+ },
+ {
+  "id": "g31-nasil-darisi",
+  "template": "nasil",
+  "hook": "‘Darısı başına’<br><em>nasıl denir?</em>",
+  "literal": "Millet to your head!",
+  "options": [
+   {
+    "en": "You're next!",
+    "tr": "Nişanda, düğünde"
+   },
+   {
+    "en": "Hope you get one too!",
+    "tr": "Bir şey alınınca"
+   },
+   {
+    "en": "Fingers crossed!",
+    "tr": "Bekleyen birine"
+   }
+  ],
+  "cover": "‘Darısı başına’<br><em>nasıl denir?</em>",
+  "kind": "reels"
+ },
+ {
+  "id": "g32-nasil-ohsun",
+  "template": "nasil",
+  "hook": "‘Oh olsun!’<br><em>nasıl denir?</em>",
+  "literal": "Oh, let it be!",
+  "options": [
+   {
+    "en": "Serves you right!",
+    "tr": "Oh olsun sana!"
+   },
+   {
+    "en": "You had it coming!",
+    "tr": "Hak ettin!"
+   },
+   {
+    "en": "That's karma!",
+    "tr": "İşte karma!"
+   }
+  ],
+  "cover": "‘Oh olsun!’<br><em>nasıl denir?</em>",
+  "kind": "reels"
+ },
+ {
+  "id": "g33-vs-2027",
+  "template": "vs",
+  "badge": "YENİ YIL 2027",
+  "hook": "2027<br><em>hedefleri</em>",
+  "tr_label": "ESKİ USUL",
+  "na_label": "GEN Z USULÜ",
+  "rounds": [
+   {
+    "ctx": "‘Spora başlayacağım’",
+    "tr": "I will go to the gym.",
+    "na": "Gym arc starts now."
+   },
+   {
+    "ctx": "‘Çok çalışacağım’",
+    "tr": "I will study more.",
+    "na": "Locking in."
+   },
+   {
+    "ctx": "‘Ekranı azaltacağım’",
+    "tr": "I'll use my phone less.",
+    "na": "Touching more grass."
+   }
+  ],
+  "cover": "2027 hedefi<br><em>Gen Z usulü</em>",
+  "kind": "reels"
+ },
+ {
+  "id": "k01-wat-mulakat",
+  "kicker": "WORK & TRAVEL 2027",
+  "hook": "İşveren mülakatına<br><em>bu 5 soruyla</em> hazırlan",
+  "promise": "Her soruya kısa ve doğal bir cevap.",
+  "items": [
+   {
+    "when": "KENDİNİ ANLAT",
+    "en": "Tell me about yourself.",
+    "tr": "Bize kendinden bahset.",
+    "reply": "I study tourism, and I love meeting people."
+   },
+   {
+    "when": "NEDEN BU İŞ?",
+    "en": "Why do you want this job?",
+    "tr": "Bu işi neden istiyorsun?",
+    "reply": "I enjoy working in a busy, friendly team."
+   },
+   {
+    "when": "DENEYİM",
+    "en": "Have you worked with customers?",
+    "tr": "Müşteriyle çalıştın mı?",
+    "reply": "Yes, I worked at a café last summer."
+   },
+   {
+    "when": "ZOR DURUM",
+    "en": "What would you do if a guest got angry?",
+    "tr": "Bir misafir sinirlenirse ne yaparsın?",
+    "reply": "I'd stay calm, listen and find a solution."
+   },
+   {
+    "when": "TARİHLER",
+    "en": "When are you available?",
+    "tr": "Hangi tarihlerde müsaitsin?",
+    "reply": "I'm available from June 15 to September 20."
+   }
+  ],
+  "quiz": {
+   "q": "‘Can you work weekends?’<br>En iyi cevap:",
+   "options": [
+    "Yes, no problem!",
+    "Maybe, I don't know.",
+    "I'd rather not."
+   ],
+   "answer": 0,
+   "why": "Sezonluk işte esneklik önemli: net ve olumlu cevap ver."
+  },
+  "save": "Kaydet:<br><em>mülakattan önce bak.</em>",
+  "send": "Work & Travel'a başvuran arkadaşına gönder.",
+  "ask": "Mülakatın ne zaman? En çok hangi soru korkutuyor?",
+  "kind": "carousel"
+ },
+ {
+  "id": "k02-toplanti",
+  "kicker": "ONLINE TOPLANTI",
+  "hook": "Zoom'da, Teams'te<br><em>bu 5 cümle</em> yeter",
+  "promise": "Online ders, staj ya da iş: kamera açıkken lazım.",
+  "items": [
+   {
+    "when": "MİKROFON",
+    "en": "Sorry, I was on mute.",
+    "tr": "Pardon, mikrofonum kapalıydı.",
+    "tip": "Karşındakine: <b>You're on mute.</b>"
+   },
+   {
+    "when": "EKRAN",
+    "en": "Can everyone see my screen?",
+    "tr": "Herkes ekranımı görebiliyor mu?",
+    "reply": "Yes, we can see it."
+   },
+   {
+    "when": "BAĞLANTI",
+    "en": "You froze for a second.",
+    "tr": "Bir an donup kaldın.",
+    "tip": "Ses gidip geliyorsa: <b>You're breaking up.</b>"
+   },
+   {
+    "when": "LİNK",
+    "en": "I'll drop the link in the chat.",
+    "tr": "Linki sohbete bırakıyorum.",
+    "tip": "<b>drop</b> = hızlıca paylaşmak."
+   },
+   {
+    "when": "SONRAYA",
+    "en": "Let's take this offline.",
+    "tr": "Bunu toplantıdan sonra konuşalım.",
+    "tip": "İnterneti kapat demek değil!"
+   }
+  ],
+  "quiz": {
+   "q": "Hocan: ‘You're on mute.’<br>Ne yapmalısın?",
+   "options": [
+    "Konuşmayı bırak.",
+    "Mikrofonunu aç.",
+    "Kamerayı kapat."
+   ],
+   "answer": 1,
+   "why": "<b>on mute</b> = mikrofon kapalı. Aç ve devam et."
+  },
+  "save": "Kaydet:<br><em>toplantıdan önce bak.</em>",
+  "send": "Online staj yapan arkadaşına gönder.",
+  "ask": "Online toplantıda başına gelen en garip şey ne?",
+  "kind": "carousel"
+ },
+ {
+  "id": "k03-yilin-kelimeleri",
+  "kicker": "YILIN KELİMELERİ 2026",
+  "hook": "Sözlükler seçti:<br><em>2026'nın</em> 5 kelimesi",
+  "promise": "Anlamları ve gerçek cümlelerde kullanımları.",
+  "items": [
+   {
+    "when": "CAMBRIDGE: HUMAN",
+    "en": "This is human-made, not AI.",
+    "tr": "Bu insan yapımı, yapay zekâ değil.",
+    "tip": "Cambridge'in 2026 kelimesi: <b>human-written</b>, <b>human-made</b>."
+   },
+   {
+    "when": "COLLINS: MOGGING",
+    "en": "Her new phone mogs mine.",
+    "tr": "Yeni telefonu benimkine fark atıyor.",
+    "tip": "<b>mog</b> = gölgede bırakmak. Collins'in 2026 kelimesi."
+   },
+   {
+    "when": "DICTIONARY.COM: MAXXING",
+    "en": "I'm sleepmaxxing this week.",
+    "tr": "Bu hafta uykumu sonuna kadar optimize ediyorum.",
+    "tip": "<b>-maxxing</b> = bir şeyi sonuna kadar artırmak."
+   },
+   {
+    "when": "KISA LİSTE: UNC",
+    "en": "Okay unc, calm down.",
+    "tr": "Tamam amca, sakin ol.",
+    "tip": "Dictionary.com kısa listesinde: 'eski kafalı' diye takılmak."
+   },
+   {
+    "when": "İZLENECEK: FOBO",
+    "en": "AI is giving me FOBO.",
+    "tr": "Yapay zekâ bende FOBO yapıyor.",
+    "tip": "<b>fear of becoming obsolete</b> = gereksiz kalma korkusu."
+   }
+  ],
+  "quiz": {
+   "q": "‘The sequel mogs the original.’",
+   "options": [
+    "Devam filmi ilkini gölgede bırakıyor.",
+    "Devam filmi ilkini kopyalıyor.",
+    "Devam filmi ilkinden kötü."
+   ],
+   "answer": 0,
+   "why": "<b>mog</b> = fark atmak, gölgede bırakmak."
+  },
+  "save": "Kaydet:<br><em>2026'yı 5 kelimede anla.</em>",
+  "send": "Kelime meraklısı arkadaşına gönder.",
+  "ask": "Sence 2026'nın kelimesi ne olmalıydı?",
+  "kind": "carousel"
+ },
+ {
+  "id": "k04-mesaj",
+  "kicker": "MESAJLAŞMA",
+  "hook": "Yabancı arkadaşın<br><em>böyle yazarsa</em>",
+  "promise": "5 kısaltma: ne demek, nasıl cevap verilir.",
+  "items": [
+   {
+    "when": "NGL",
+    "en": "ngl, that movie was mid.",
+    "tr": "Yalan yok, o film vasattı.",
+    "tip": "<b>ngl</b> = not gonna lie. <b>mid</b> = vasat."
+   },
+   {
+    "when": "WYD",
+    "en": "wyd?",
+    "tr": "Napıyosun?",
+    "reply": "nm, just chilling. hbu?"
+   },
+   {
+    "when": "LMK",
+    "en": "lmk if you can come!",
+    "tr": "Gelebilirsen haber ver!",
+    "tip": "<b>lmk</b> = let me know."
+   },
+   {
+    "when": "OMW",
+    "en": "omw, 5 mins!",
+    "tr": "Yoldayım, 5 dakikaya oradayım!",
+    "tip": "<b>omw</b> = on my way. Bazen daha evden çıkmamıştır."
+   },
+   {
+    "when": "FR",
+    "en": "fr? no way!",
+    "tr": "Ciddi misin? Olamaz!",
+    "tip": "<b>fr</b> = for real. Güçlü onay: <b>fr fr</b>."
+   }
+  ],
+  "quiz": {
+   "q": "‘hbu?’ ne demek?",
+   "options": [
+    "Hepimiz mi?",
+    "Ya sen?",
+    "Merhaba dostum!"
+   ],
+   "answer": 1,
+   "why": "<b>hbu</b> = how about you, yani “ya sen?”"
+  },
+  "save": "Kaydet:<br><em>mesajlarda çözersin.</em>",
+  "send": "Yabancı arkadaşıyla yazışan birine gönder.",
+  "ask": "En çok hangi kısaltmayı görüyorsun?",
+  "kind": "carousel"
+ },
+ {
+  "id": "k05-vize",
+  "kicker": "VİZE GÖRÜŞMESİ",
+  "hook": "Vize görüşmesinde<br><em>kısa ve net</em> konuş",
+  "promise": "Sorulabilecek 5 soru, tek cümlelik cevaplar.",
+  "items": [
+   {
+    "when": "AMAÇ",
+    "en": "What's the purpose of your trip?",
+    "tr": "Seyahatinin amacı ne?",
+    "reply": "I'm joining the Work and Travel program."
+   },
+   {
+    "when": "İŞ",
+    "en": "Where will you work?",
+    "tr": "Nerede çalışacaksın?",
+    "reply": "At a water park in Virginia, as a lifeguard."
+   },
+   {
+    "when": "OKUL",
+    "en": "What do you study?",
+    "tr": "Ne okuyorsun?",
+    "reply": "I'm a third-year engineering student."
+   },
+   {
+    "when": "DÖNÜŞ",
+    "en": "When will you come back?",
+    "tr": "Ne zaman döneceksin?",
+    "reply": "In September, before my semester starts."
+   },
+   {
+    "when": "SONRASI",
+    "en": "What will you do after graduation?",
+    "tr": "Mezun olunca ne yapacaksın?",
+    "reply": "I plan to work as an engineer in Türkiye."
+   }
+  ],
+  "quiz": {
+   "q": "‘Have you been to the US before?’<br>İlk kez gidiyorsun:",
+   "options": [
+    "No, this is my first time.",
+    "No, never in my life.",
+    "Not yet, I am going."
+   ],
+   "answer": 0,
+   "why": "Kısa ve doğal: <b>No, this is my first time.</b>"
+  },
+  "save": "Kaydet:<br><em>görüşmeden önce bak.</em>",
+  "send": "Vize randevusu olan arkadaşına gönder.",
+  "ask": "Vize görüşmesinde en çok hangi soru seni geriyor?",
+  "kind": "carousel"
+ },
+ {
+  "id": "k06-genz",
+  "kicker": "GEN Z İNGİLİZCESİ",
+  "hook": "Dizide, TikTok'ta<br><em>her gün duyduğun</em> 5 kelime",
+  "promise": "Anlamı, örnek cümle ve ne zaman kullanılmaz.",
+  "items": [
+   {
+    "when": "LOCKED IN",
+    "en": "Finals week. I'm locked in.",
+    "tr": "Final haftası. Tam odaklandım.",
+    "tip": "Arkadaş arasında; mülakatta değil."
+   },
+   {
+    "when": "DELULU",
+    "en": "I'm delulu, but it's working.",
+    "tr": "Hayalciyim ama işe yarıyor.",
+    "tip": "<b>delusional</b>'dan: kendini tatlı tatlı kandırmak."
+   },
+   {
+    "when": "CANON EVENT",
+    "en": "Missing the last bus is a canon event.",
+    "tr": "Son otobüsü kaçırmak herkesin başına gelir.",
+    "tip": "Herkesin yaşadığı, 'olması gereken' an."
+   },
+   {
+    "when": "SIDE QUEST",
+    "en": "Coffee first. Quick side quest.",
+    "tr": "Önce kahve. Küçük bir yan görev.",
+    "tip": "Oyunlardan: plan dışı küçük macera."
+   },
+   {
+    "when": "AURA",
+    "en": "He walked in with so much aura.",
+    "tr": "İçeri öyle bir havayla girdi ki.",
+    "tip": "<b>aura farming</b> = havalı görünmeye çalışmak."
+   }
+  ],
+  "quiz": {
+   "q": "‘Finals week. I'm locked in.’",
+   "options": [
+    "Odama kilitlendim.",
+    "Tam odaklandım.",
+    "Sınavdan kaçtım."
+   ],
+   "answer": 1,
+   "why": "<b>locked in</b> = dikkatini tamamen vermiş, odaklanmış."
+  },
+  "save": "Kaydet:<br><em>dizide yakala.</em>",
+  "send": "Hep TikTok izleyen arkadaşına gönder.",
+  "ask": "Bu hafta hangisi sendin?",
+  "kind": "carousel"
+ },
+ {
+  "id": "k07-eposta",
+  "kicker": "E-POSTA DİLİ",
+  "hook": "İş e-postasında<br><em>aslında ne diyorlar?</em>",
+  "promise": "Kibar kalıplar ve arkasındaki gerçek anlam.",
+  "items": [
+   {
+    "when": "PER MY LAST EMAIL",
+    "en": "Per my last email…",
+    "tr": "Son e-postamda da yazdığım gibi…",
+    "tip": "Çoğu zaman: <b>'Zaten yazmıştım.'</b>"
+   },
+   {
+    "when": "JUST FOLLOWING UP",
+    "en": "Just following up on this.",
+    "tr": "Bu konuyu takip ediyorum.",
+    "tip": "Çoğu zaman: <b>'Hâlâ cevap bekliyorum.'</b>"
+   },
+   {
+    "when": "THANKS IN ADVANCE",
+    "en": "Thanks in advance!",
+    "tr": "Şimdiden teşekkürler!",
+    "tip": "Kibar ama: <b>'Yapacağını varsayıyorum.'</b>"
+   },
+   {
+    "when": "GENTLE REMINDER",
+    "en": "Just a gentle reminder…",
+    "tr": "Nazik bir hatırlatma…",
+    "tip": "Çoğu zaman: <b>'Unuttun, değil mi?'</b>"
+   },
+   {
+    "when": "LET ME KNOW",
+    "en": "Let me know if you have any questions.",
+    "tr": "Sorun olursa haber ver.",
+    "tip": "Bu gerçekten kibar ve güvenli. Kullan!"
+   }
+  ],
+  "quiz": {
+   "q": "Müdürün: ‘Per my last email…’<br>En iyi cevap:",
+   "options": [
+    "Thanks for the reminder!",
+    "So sorry, I'll do it today.",
+    "What last email?"
+   ],
+   "answer": 1,
+   "why": "Kısa bir özür ve net bir zaman ver."
+  },
+  "save": "Kaydet:<br><em>e-postayı doğru oku.</em>",
+  "send": "Stajda İngilizce yazışan arkadaşına gönder.",
+  "ask": "Sen hangisini en çok görüyorsun?",
+  "kind": "carousel"
+ },
+ {
+  "id": "k08-ofis-fiil",
+  "kicker": "OFİS İNGİLİZCESİ",
+  "hook": "Ofiste her gün<br><em>bu 5 fiili</em> duyacaksın",
+  "promise": "E-postada, toplantıda, Slack'te.",
+  "items": [
+   {
+    "when": "REACH OUT",
+    "en": "Feel free to reach out.",
+    "tr": "Çekinmeden ulaş.",
+    "tip": "<b>reach out</b> = iletişime geçmek."
+   },
+   {
+    "when": "FOLLOW UP",
+    "en": "I'll follow up next week.",
+    "tr": "Haftaya tekrar yazarım.",
+    "tip": "Bir konuyu takip etmek, tekrar dönmek."
+   },
+   {
+    "when": "LOOP IN",
+    "en": "I'll loop in Ayşe.",
+    "tr": "Ayşe'yi de dahil ediyorum.",
+    "tip": "Birini e-postaya ya da konuya eklemek."
+   },
+   {
+    "when": "CIRCLE BACK",
+    "en": "Let's circle back to this.",
+    "tr": "Buna sonra dönelim.",
+    "tip": "Bir konuya daha sonra geri dönmek."
+   },
+   {
+    "when": "SIGN OFF ON",
+    "en": "Can you sign off on this?",
+    "tr": "Bunu onaylar mısın?",
+    "tip": "<b>sign off on</b> = resmî olarak onaylamak."
+   }
+  ],
+  "quiz": {
+   "q": "‘I'll loop you in.’",
+   "options": [
+    "Seni de dahil edeceğim.",
+    "Seni döngüye sokacağım.",
+    "Seni engelleyeceğim."
+   ],
+   "answer": 0,
+   "why": "<b>loop in</b> = birini konuya, e-postaya eklemek."
+  },
+  "save": "Kaydet:<br><em>stajın ilk günü lazım.</em>",
+  "send": "Staja başlayacak arkadaşına gönder.",
+  "ask": "Hangisini Türkçe konuşurken de kullanıyorsun?",
+  "kind": "carousel"
+ },
+ {
+  "id": "k09-erasmus-sozlu",
+  "kicker": "ERASMUS 2027–28",
+  "hook": "Erasmus sözlü sınavına<br><em>bu 5 soruyla</em> hazırlan",
+  "promise": "Sorulabilecek sorular ve doğal cevap kalıpları.",
+  "items": [
+   {
+    "when": "NEDEN ERASMUS?",
+    "en": "Why do you want to go on Erasmus?",
+    "tr": "Neden Erasmus'a gitmek istiyorsun?",
+    "reply": "I want to study in an international environment."
+   },
+   {
+    "when": "NEDEN ORASI?",
+    "en": "Why did you choose this university?",
+    "tr": "Neden bu üniversiteyi seçtin?",
+    "reply": "It's strong in my field, and the courses fit mine."
+   },
+   {
+    "when": "KATKISI",
+    "en": "How will it help your studies?",
+    "tr": "Derslerine nasıl katkı sağlar?",
+    "reply": "I'll take courses we don't have at home."
+   },
+   {
+    "when": "ZORLUKLAR",
+    "en": "How will you deal with problems abroad?",
+    "tr": "Yurt dışında sorunlarla nasıl başa çıkarsın?",
+    "reply": "I'm independent, and I ask for help when I need it."
+   },
+   {
+    "when": "KENDİNİ TANIT",
+    "en": "Tell us about yourself.",
+    "tr": "Kendinden bahset.",
+    "reply": "I'm a second-year architecture student from Bursa."
+   }
+  ],
+  "quiz": {
+   "q": "Soruyu anlamadın:",
+   "options": [
+    "What?",
+    "Could you repeat the question, please?",
+    "I don't understand English."
+   ],
+   "answer": 1,
+   "why": "Soruyu tekrar istemek tamamen normal: kibar ve güvenli."
+  },
+  "save": "Kaydet:<br><em>sınavdan önce bak.</em>",
+  "send": "Erasmus'a başvuracak arkadaşına gönder.",
+  "ask": "Erasmus için hangi ülkeyi düşünüyorsun?",
+  "kind": "carousel"
+ },
+ {
+  "id": "k10-sosyal",
+  "kicker": "SOSYAL MEDYA",
+  "hook": "‘SS at’ İngilizcede<br><em>nasıl denir?</em>",
+  "promise": "Her gün dediğimiz 5 şeyin doğal İngilizcesi.",
+  "items": [
+   {
+    "when": "SS AT",
+    "en": "Can you send me a screenshot?",
+    "tr": "SS atar mısın?",
+    "tip": "Kısaca: <b>Screenshot it!</b> <b>SS</b> bizdeki kadar yaygın değil."
+   },
+   {
+    "when": "KONUM AT",
+    "en": "Drop me a pin!",
+    "tr": "Konum at!",
+    "tip": "Ya da: <b>Send me your location.</b>"
+   },
+   {
+    "when": "SES AT",
+    "en": "I'll send you a voice note.",
+    "tr": "Sana ses atarım.",
+    "tip": "<b>throw</b> değil, <b>send</b>!"
+   },
+   {
+    "when": "STORY AT",
+    "en": "Post it on your story!",
+    "tr": "Story'ne at!",
+    "tip": "Story için <b>on</b>: <b>on your story</b>."
+   },
+   {
+    "when": "GT",
+    "en": "Can you follow me back?",
+    "tr": "Geri takip eder misin?",
+    "tip": "Takipleşmek: <b>follow each other</b>."
+   }
+  ],
+  "quiz": {
+   "q": "‘Konum at!’",
+   "options": [
+    "Throw me a location!",
+    "Drop me a pin!",
+    "Give me a place!"
+   ],
+   "answer": 1,
+   "why": "<b>Drop a pin</b> = haritadan konumunu gönder."
+  },
+  "save": "Kaydet:<br><em>DM'de lazım.</em>",
+  "send": "Yabancı arkadaşına DM atan birine gönder.",
+  "ask": "Başka hangisinin İngilizcesini merak ediyorsun?",
+  "kind": "carousel"
+ },
+ {
+  "id": "k11-kibar-hayir",
+  "kicker": "KİBAR HAYIR",
+  "hook": "‘No’ demeden<br><em>hayır demenin</em> 5 yolu",
+  "promise": "Native'ler çoğu zaman 'no' yerine bunları der.",
+  "items": [
+   {
+    "when": "I'M GOOD",
+    "en": "I'm good, thanks!",
+    "tr": "Gerek yok, sağ ol!",
+    "tip": "Teklife hayır. İstiyorsan: <b>Yes, please!</b>"
+   },
+   {
+    "when": "I'LL PASS",
+    "en": "I think I'll pass this time.",
+    "tr": "Bu sefer pas geçeyim.",
+    "tip": "Daveti kibarca reddetmek için."
+   },
+   {
+    "when": "RAIN CHECK",
+    "en": "Can I take a rain check?",
+    "tr": "Başka zamana erteleyebilir miyiz?",
+    "tip": "Reddetmiyorsun, erteliyorsun."
+   },
+   {
+    "when": "MAYBE NEXT TIME",
+    "en": "Maybe next time!",
+    "tr": "Belki bir dahaki sefere!",
+    "tip": "Sıcak ve güvenli bir hayır."
+   },
+   {
+    "when": "I'LL THINK ABOUT IT",
+    "en": "I'll think about it.",
+    "tr": "Bir düşüneyim.",
+    "tip": "Çoğu zaman yumuşak bir hayır."
+   }
+  ],
+  "quiz": {
+   "q": "Partiye çağrıldın, gelemiyorsun.<br>En kibarı:",
+   "options": [
+    "No.",
+    "I can't, but can I take a rain check?",
+    "Nope, not interested."
+   ],
+   "answer": 1,
+   "why": "Reddederken başka bir zaman önermek sıcak duyulur."
+  },
+  "save": "Kaydet:<br><em>kibar kal.</em>",
+  "send": "Hep 'no' diyen arkadaşına gönder.",
+  "ask": "Sen en çok hangisini kullanırsın?",
+  "kind": "carousel"
+ },
+ {
+  "id": "k12-yeniyil-mesaj",
+  "kicker": "YENİ YIL MESAJI",
+  "hook": "Yeni yıl mesajını<br><em>doğru tonda</em> yaz",
+  "promise": "Grup sohbeti, arkadaş, hoca, iş yeri, LinkedIn.",
+  "items": [
+   {
+    "when": "GRUP SOHBETİ",
+    "en": "HNY!! 2027 is our year fr",
+    "tr": "Mutlu yıllar!! 2027 bizim yılımız, cidden",
+    "tip": "<b>HNY</b> = Happy New Year. Sadece samimi ortamda."
+   },
+   {
+    "when": "ARKADAŞA",
+    "en": "Here's to more trips together!",
+    "tr": "Birlikte daha çok geziye!",
+    "tip": "<b>Here's to…</b> = …a kadeh kaldırıyorum."
+   },
+   {
+    "when": "HOCANA",
+    "en": "Thank you for all your support this year.",
+    "tr": "Bu yılki desteğiniz için teşekkürler.",
+    "reply": "Happy New Year to you too!"
+   },
+   {
+    "when": "İŞ YERİNE",
+    "en": "Wishing you a happy and healthy 2027!",
+    "tr": "Mutlu ve sağlıklı bir 2027 dilerim!",
+    "tip": "Herkese uyar: resmî ama sıcak."
+   },
+   {
+    "when": "LINKEDIN",
+    "en": "Grateful for everything I learned in 2026.",
+    "tr": "2026'da öğrendiğim her şey için minnettarım.",
+    "tip": "Kısa ve samimi tut."
+   }
+  ],
+  "quiz": {
+   "q": "Hocana yazıyorsun:",
+   "options": [
+    "HNY!! love u",
+    "Wishing you a happy and healthy 2027!",
+    "New year, new me lol"
+   ],
+   "answer": 1,
+   "why": "Hocaya: sıcak ama resmî. Kısaltma yok."
+  },
+  "save": "Kaydet:<br><em>31 Aralık'ta lazım.</em>",
+  "send": "Yabancı arkadaşına mesaj atacak birine gönder.",
+  "ask": "Bu yıl kime İngilizce mesaj atacaksın?",
+  "kind": "carousel"
+ },
+ {
+  "id": "k13-hedef",
+  "kicker": "2027 HEDEFLERİ",
+  "hook": "2027 hedefini<br><em>İngilizce</em> söyle",
+  "promise": "5 kalıp, kendi hedefinle doldur.",
+  "items": [
+   {
+    "when": "KARAR",
+    "en": "In 2027, I'm going to lock in.",
+    "tr": "2027'de tam odaklanacağım.",
+    "tip": "Kararlı plan: <b>I'm going to…</b>"
+   },
+   {
+    "when": "BAŞLAMAK",
+    "en": "I want to start speaking more English.",
+    "tr": "Daha çok İngilizce konuşmaya başlamak istiyorum.",
+    "tip": "<b>start</b> + <b>-ing</b>."
+   },
+   {
+    "when": "AZALTMAK",
+    "en": "I'm cutting down on doomscrolling.",
+    "tr": "Sonsuz kaydırmayı azaltıyorum.",
+    "tip": "<b>cut down on</b> = azaltmak."
+   },
+   {
+    "when": "HEDEF",
+    "en": "My goal is to get a 7 in IELTS.",
+    "tr": "Hedefim IELTS'ten 7 almak.",
+    "reply": "You've got this!"
+   },
+   {
+    "when": "YENİ DÖNEM",
+    "en": "This is my glow-up year.",
+    "tr": "Bu benim parlama yılım.",
+    "tip": "<b>glow-up</b> = kendini geliştirip parlamak."
+   }
+  ],
+  "quiz": {
+   "q": "‘I'm cutting down on sugar.’",
+   "options": [
+    "Şekeri tamamen bırakıyorum.",
+    "Şekeri azaltıyorum.",
+    "Şekeri kesiyorum."
+   ],
+   "answer": 1,
+   "why": "<b>cut down on</b> = azaltmak. Tamamen bırakmak: <b>quit</b>."
+  },
+  "save": "Kaydet:<br><em>yıl boyu bak.</em>",
+  "send": "Hedefini birlikte takip edeceğin arkadaşına gönder.",
+  "ask": "2027 hedefini İngilizce yaz!",
+  "kind": "carousel"
+ },
+ {
+  "id": "k14-aralik-ozet",
+  "kicker": "ARALIK ÖZETİ",
+  "hook": "Bu ay öğrendiğin<br><em>5 altın cümle</em>",
+  "promise": "2027'ye bunlarla gir.",
+  "items": [
+   {
+    "when": "DAVET",
+    "en": "I'm down! What time?",
+    "tr": "Varım! Saat kaçta?",
+    "tip": "<b>Who's down?</b> = Kim var?"
+   },
+   {
+    "when": "TOPLANTI",
+    "en": "Sorry, I was on mute.",
+    "tr": "Pardon, mikrofonum kapalıydı.",
+    "tip": "<b>on mute</b>, dilsiz değil!"
+   },
+   {
+    "when": "İŞ",
+    "en": "I'll get back to you.",
+    "tr": "Sana dönüş yaparım.",
+    "tip": "<b>return you</b> değil."
+   },
+   {
+    "when": "NAZAR",
+    "en": "Knock on wood!",
+    "tr": "Nazar değmesin!",
+    "tip": "İngiltere'de: <b>Touch wood!</b>"
+   },
+   {
+    "when": "TEKLİF",
+    "en": "I'm good, thanks!",
+    "tr": "Gerek yok, sağ ol!",
+    "tip": "Bir teklife kibar hayır."
+   }
+  ],
+  "quiz": {
+   "q": "‘Who's down for pizza?’",
+   "options": [
+    "Aşağıda kim var?",
+    "Pizzaya kim var?",
+    "Pizza kimde?"
+   ],
+   "answer": 1,
+   "why": "<b>Who's down?</b> = Kim katılıyor? Cevap: <b>I'm down!</b>"
+  },
+  "save": "Kaydet:<br><em>2027'ye hazır ol.</em>",
+  "send": "Birlikte İngilizce çalıştığın arkadaşına gönder.",
+  "ask": "2027'de İngilizceyle ne yapmak istiyorsun?",
+  "kind": "carousel"
+ },
+ {
+  "id": "k15-wat-iste",
+  "kicker": "WORK & TRAVEL · İŞTE",
+  "hook": "İşin ilk haftası:<br><em>bu 5 cümle</em> lazım",
+  "promise": "Eğitim, mola, vardiya ve yardım istemek.",
+  "items": [
+   {
+    "when": "EĞİTİM",
+    "en": "Could you show me how this works?",
+    "tr": "Bunun nasıl çalıştığını gösterir misin?",
+    "reply": "Sure, watch me first."
+   },
+   {
+    "when": "ANLAMADIN",
+    "en": "Sorry, I didn't catch that.",
+    "tr": "Pardon, tam anlayamadım.",
+    "tip": "<b>What?</b> yerine bu: kibar ve doğal."
+   },
+   {
+    "when": "MOLA",
+    "en": "Is it okay if I take my break now?",
+    "tr": "Şimdi molamı alabilir miyim?",
+    "reply": "Sure, fifteen minutes."
+   },
+   {
+    "when": "VARDİYA",
+    "en": "Could I swap shifts with someone?",
+    "tr": "Biriyle vardiya değiştirebilir miyim?",
+    "tip": "<b>swap shifts</b> = vardiya değişmek."
+   },
+   {
+    "when": "MÜŞTERİ",
+    "en": "Let me check that for you.",
+    "tr": "Hemen bakıyorum.",
+    "tip": "Cevabı bilmiyorsan en güvenli cümle."
+   }
+  ],
+  "quiz": {
+   "q": "Müdürün çok hızlı konuştu,<br>anlamadın:",
+   "options": [
+    "What?",
+    "Sorry, I didn't catch that.",
+    "Repeat!"
+   ],
+   "answer": 1,
+   "why": "<b>What?</b> ve <b>Repeat!</b> sert duyulur."
+  },
+  "save": "Kaydet:<br><em>ilk hafta lazım.</em>",
+  "send": "Work & Travel'a gidecek arkadaşına gönder.",
+  "ask": "Hangi işte çalışmak istiyorsun?",
+  "kind": "carousel"
+ }
+]

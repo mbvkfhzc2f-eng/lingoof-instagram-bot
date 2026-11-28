@@ -33,11 +33,11 @@ ffmpeg'de `zscale` süzgeci olmalı (`ffmpeg -filters | grep zscale`).
 | `hata` | Hata Avı: 3 sn sayaç, yanlış kelime turuncu dalgalı çizgiyle işaretlenir, cümle yerinde düzelir, Goof Türkçe açıklar |
 | `quiz` | 3 Saniye Testi: iki seçenek, doğru olan yeşerir, yanlış kapanır, Goof açıklar |
 | `pov` | POV sohbet: uygulamanın karakterleri (Emma, Leo, Alex, Sofia, Nina…) yazar, ders kitabı cevabı gelir, native cevap gelir |
-| `nasil` | Türkçe ifade: kelimesi kelimesine çeviri çizilir, 3 doğal karşılık gelir |
-| `vs` | Türk usulü vs native: üç tur |
+| `nasil` | Türkçe ifade: kelimesi kelimesine çeviri çizilir, 3 doğal karşılık gelir (`lit_label` ile etiket değişir) |
+| `vs` | İki sütunlu karşılaştırma, üç tur: varsayılan Türk usulü vs native; `tr_label`/`na_label` ile ders kitabı vs 2026, B1 vs C1… |
 | `urun` | Uygulamada böyle: alıştırmada yanlış seçim, Goof'un açıklaması, uygulamanın sloganı ve sahne çizimiyle özellikler |
 
-Alanlar için `plans/aralik.py` örnek: her şablon için en az bir tam örnek var.
+Alanlar için `plans/guncel.py` örnek (Aralık 2026'nın güncel planı): her şablon için en az bir tam örnek var. Tüm şablonlarda `badge` üstteki etiketi değiştirir. Threads özet kartları: `python3 threads_cards.py plans/threads_kartlar.json [id ...]`.
 
 ## Kalite kuralları (uretim_kalitesi.md §5'ten)
 
@@ -60,6 +60,8 @@ Alanlar için `plans/aralik.py` örnek: her şablon için en az bir tam örnek v
 `render.py` bunların hepsini ölçer ve `out/<id>/qc.json`'a yazar; `block` boş değilse içerik yayına girmez.
 
 ## İçerik kuralları
+
+- **Önce `../ICERIK_STANDARDI.md`:** klasik örnekler (I am agree, bored/boring, raining cats and dogs, Kolay gelsin → Let it come easy…) kullanılmaz; her içerik 2025–2026'nın gerçek İngilizcesini, kitlenin şu anki durumunu (Work & Travel, Erasmus, sınavlar, online iş), doğal bir ince anlamı ya da Türkçeden gelen modern bir hatayı taşır.
 
 - İngilizce cümleler doğal ve doğru olmalı; emin olunmayan kalıp kullanılmaz. Türkçe açıklama kısa ve sohbet dilinde.
 - Uygulama hakkında yalnızca uygulamanın kendi metinlerindeki iddialar: "Hata yap. Düzelt. Devam et.", her şık için Türkçe açıklama,
