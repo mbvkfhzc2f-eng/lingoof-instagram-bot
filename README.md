@@ -34,8 +34,10 @@ Plandaki (`posts.json`) reels ve carousel'leri Türkiye saatiyle, takvimdeki saa
 Paylaşım, istatistik ve geçmiş iş akışları güncel token'ı oradan açar; önbellekte yoksa ya da açılamazsa IG_TOKEN secret'ı
 kullanılır. Token'lar günlüklerde görünmez, şifreli dosya depoya girmez. GH_PAT gerekmez; eklenirse secret da güncellenir.
 
-Aynı iş akışı FB_TOKEN'ın geçerliliğini ve kalan süresini yazar; 14 günden az kalınca uyarı verir. Facebook token'ı bitse de
-paylaşım Instagram token'ıyla sürer, yalnızca lisanslı müzik eklenemez (kendi fon müziğimizle olan sürüm gider).
+Facebook tarafında FB_TOKEN bir kullanıcı token'ıdır. Aynı iş akışı ondan LinGoof sayfasının süresiz sayfa token'ını türetir ve
+şifreli önbelleğe yazar; bot önce onu kullanır (lisanslı müzik dahil). FB_TOKEN'ın geçerliliği ve veri erişimi süresi her çalışmada
+yazılır, 14 günden az kalınca uyarı çıkar. Facebook tarafı tamamen düşse de paylaşım Instagram token'ıyla sürer; o zaman yalnızca
+lisanslı müzik eklenemez (kendi fon müziğimizle olan sürüm gider).
 
 Önbellek 7 gün hiç kullanılmazsa GitHub siler; bot her 15 dakikada okuduğu için bu ancak tüm iş akışları uzun süre kapalı
 kalırsa olur. O zaman README'deki adımla yeni token üretip IG_TOKEN'ı güncellemek yeterli.
