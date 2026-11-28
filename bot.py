@@ -315,15 +315,26 @@ def main():
     mode = (os.environ.get('MODE') or 'post').strip().lower()
     token = (os.environ.get('IG_TOKEN_LIVE') or os.environ.get('IG_TOKEN', '')).strip()   # önbellekteki güncel token önce
     fb_token = os.environ.get('FB_TOKEN', '').strip()
+    fb_page = os.environ.get('FB_TOKEN_LIVE', '').strip()     # süresiz sayfa token'ı (token_store.py), varsa önce o
     now = datetime.now(TZ)
     timeout = int(cfg.get('video_timeout_seconds', 600))
     version = cfg.get('api_version', 'v24.0')
 
     api = None
-    if fb_token and (cfg.get('facebook_login') or mode == 'audio'):
+    want = cfg.get('ig_username', 'lingoof.app').lstrip('@').lower()
+    if fb_page and (cfg.get('facebook_login') or mode == 'audio'):
+        # Süresiz sayfa token'ı: sayfanın kendisi "me"dir; bağlı Instagram hesabı doğrudan okunur.
+        papi = Api(fb_page, version, 'graph.facebook.com')
+        try:
+            acc = papi.call('GET', 'me', {'fields': 'name,instagram_business_account{id,username}'}).get('instagram_business_account') or {}
+            if acc.get('username', '').lower() == want:
+                api, ig_id = papi, acc['id']
+                print(f'Hesap: @{acc["username"]} (Facebook sayfa token\'ı)  ·  Türkiye saati: {now:%d.%m.%Y %H:%M}')
+        except RuntimeError as e:
+            print(f"(Not) Sayfa token'ıyla bağlanılamadı, kullanıcı token'ı deneniyor: {e}")
+    if api is None and fb_token and (cfg.get('facebook_login') or mode == 'audio'):
         # Facebook ile giriş: hesabı bağlı Facebook sayfası üzerinden bulur. Olmazsa IG_TOKEN'a düşer.
         fapi = Api(fb_token, version, 'graph.facebook.com')
-        want = cfg.get('ig_username', 'lingoof.app').lstrip('@').lower()
         try:
             pages = fapi.call('GET', 'me/accounts', {'fields': 'name,instagram_business_account{id,username}', 'limit': '100'}).get('data', [])
             acc = next((p['instagram_business_account'] for p in pages

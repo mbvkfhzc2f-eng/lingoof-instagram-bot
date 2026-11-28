@@ -33,6 +33,7 @@ jobs:
       - name: Token'ı aç
         env:
           IG_TOKEN: ${{ secrets.IG_TOKEN }}
+          FB_TOKEN: ${{ secrets.FB_TOKEN }}
         run: python3 token_store.py load
 
       - name: İstatistikleri oku
