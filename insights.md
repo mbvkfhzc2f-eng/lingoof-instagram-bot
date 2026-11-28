@@ -1,6 +1,6 @@
 # @lingoof.app istatistikleri
 
-Güncelleme: 28.11.2026 16:59 (Türkiye saati)
+Güncelleme: 28.11.2026 17:18 (Türkiye saati)
 
 ## Hesap
 
@@ -12,19 +12,19 @@ Güncelleme: 28.11.2026 16:59 (Türkiye saati)
 
 | Tarih | # | İlk satır | İzlenme | Erişim | Ort. izlenme | İzlenme oranı | İlk 3 sn kalma | Paylaşım/erişim | Kayıt/erişim | LRS |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-27 19:33 | 26 | [Efsane Cuma'da yurt dışında alışveriş? 🛍️](https://www.instagram.com/reel/DgQHg80gXve/) | 450 | 377 | 1.9 sn | %5,0 | %7,3 | %0,0 | %0,5 | -1.19 |
+| 2026-11-27 19:33 | 26 | [Efsane Cuma'da yurt dışında alışveriş? 🛍️](https://www.instagram.com/reel/DgQHg80gXve/) | 451 | 379 | 1.9 sn | %5,0 | %6,5 | %0,0 | %0,5 | -1.2 |
 | 2026-11-26 19:33 | 24 | [Hatayı bul #2 👀 Bu cümlede 1 hata var:](https://www.instagram.com/reel/DgNitmUnDzM/) | 240 | 167 | 5.3 sn | %19,2 | %31,3 | %0,0 | %0,6 | 0.48 |
 | 2026-11-25 19:34 | 22 | [Türkçe deyimleri BİREBİR çevirince 💀 #2](https://www.instagram.com/reel/DgK9-AwFk1c/) | 177 | 143 | 3.7 sn | %14,7 | %19,9 | %0,0 | %0,0 | -0.3 |
 | 2026-11-24 19:33 | 20 | [Öğretmenler Günün kutlu olsun 🍎](https://www.instagram.com/reel/DgIZG1cnOfd/) | 180 | 134 | 3.0 sn | %11,1 | %18,5 | %0,0 | %0,8 | -0.39 |
 | 2026-11-23 22:11 |  | [Reels kaydırır gibi İngilizce öğrenmek ister misin](https://www.instagram.com/reel/DgGGQIboaa0/) | 3.087 | 2.335 | 4.9 sn | – | %22,7 | %0,6 | %1,0 | 0.94 |
 | 2026-11-23 19:33 | 18 | [“Kolay gelsin” İngilizcede nasıl denir? 🤔](https://www.instagram.com/reel/DgF0ZqGj9bA/) | 256 | 200 | 2.9 sn | %15,2 | %15,0 | %0,0 | %0,5 | -0.32 |
 | 2026-11-22 07:47 | 16 | [Bugün YDS günü 🍀 Sınava giriş belgen ve kimliğin y](https://www.instagram.com/reel/DgB-0LjnF93/) | 257 | 194 | 4.9 sn | %25,5 | %29,3 | %0,0 | %0,5 | 0.68 |
-| 2026-11-21 19:32 | 14 | [YDS'den önceki gece ben 🌙📚 Abandon neydi?!](https://www.instagram.com/reel/DgAqrV9iID5/) | 258 | 211 | 3.7 sn | %14,6 | %17,7 | %0,0 | %2,4 | 0.19 |
+| 2026-11-21 19:32 | 14 | [YDS'den önceki gece ben 🌙📚 Abandon neydi?!](https://www.instagram.com/reel/DgAqrV9iID5/) | 258 | 211 | 3.7 sn | %14,6 | %17,7 | %0,0 | %2,4 | 0.2 |
 | 2026-11-20 19:32 | 12 | [Türkçe düşünüp İngilizce konuşunca 🤯 #1](https://www.instagram.com/reel/Df-F5UOAHhv/) | 253 | 209 | 4.9 sn | %21,4 | %26,8 | %0,0 | %1,4 | 0.66 |
 | 2026-11-19 19:33 | 10 | [Ders kitabı İngilizcesi vs gerçek hayat 📘😎 #1](https://www.instagram.com/reel/Df7hJhLghLr/) | 297 | 232 | 2.8 sn | %12,0 | %14,6 | %0,0 | %2,2 | -0.17 |
-| 2026-11-18 19:33 | 8 | [Türkçe deyimleri İngilizceye BİREBİR çevirince 💀](https://www.instagram.com/reel/Df48VbUgh4J/) | 1.146 | 942 | 2.8 sn | %10,7 | %12,6 | %0,1 | %0,7 | -0.61 |
+| 2026-11-18 19:33 | 8 | [Türkçe deyimleri İngilizceye BİREBİR çevirince 💀](https://www.instagram.com/reel/Df48VbUgh4J/) | 1.146 | 942 | 2.8 sn | %10,7 | %12,6 | %0,1 | %0,7 | -0.6 |
 | 2026-11-17 19:35 | 6 | [Bu cümlede 1 hata var 👀 3 saniyede bulabildin mi?](https://www.instagram.com/reel/Df2XubDGR8F/) | 218 | 174 | 5.4 sn | %17,9 | %28,9 | %0,0 | %1,7 | 0.69 |
-| 2026-11-16 19:34 | 4 | [POV: İngilizce iş görüşmesi ve ilk soru: “Tell me ](https://www.instagram.com/reel/Dfzy11TGb5p/) | 1.408 | 1.095 | 3.1 sn | %7,6 | %9,4 | %0,2 | %0,5 | -0.83 |
+| 2026-11-16 19:34 | 4 | [POV: İngilizce iş görüşmesi ve ilk soru: “Tell me ](https://www.instagram.com/reel/Dfzy11TGb5p/) | 1.408 | 1.095 | 3.1 sn | %7,6 | %9,4 | %0,2 | %0,5 | -0.82 |
 | 2026-11-15 19:35 | 2 | [POV: Turist senden fotoğrafını çekmeni istiyor 📸](https://www.instagram.com/reel/DfxOISVj222/) | 693 | 597 | 4.8 sn | %15,0 | %19,9 | %0,5 | %0,7 | 0.44 |
 | 2026-10-29 17:23 |  | [29 Ekim’i İngilizce nasıl anlatırsın? Cumhuriyetim](https://www.instagram.com/reel/DfFNi_OIU8m/) | – | – | – | – | – | – | – | – |
 | 2026-10-28 16:08 |  | [POV: Erasmus’taki ilk kahve siparişin ☕ ](https://www.instagram.com/reel/DfCgMy4Ilpd/) | – | – | – | – | – | – | – | – |
@@ -47,7 +47,7 @@ Güncelleme: 28.11.2026 16:59 (Türkiye saati)
 
 | Tarih | # | İlk satır | Görüntüleme | Erişim | Kayıt/erişim | Paylaşım/erişim | Takip | Profil ziyareti |
 |---|---|---|---|---|---|---|---|---|
-| 2026-11-28 12:33 | 101 | [in, on, at: zaman edatlarını bir kere öğren, bitsi](https://www.instagram.com/p/DgR8ShaE7Xb/) | 114 | 48 | %2,1 | %0,0 | 0 | 1 |
+| 2026-11-28 12:33 | 101 | [in, on, at: zaman edatlarını bir kere öğren, bitsi](https://www.instagram.com/p/DgR8ShaE7Xb/) | 120 | 48 | %2,1 | %0,0 | 0 | 1 |
 | 2026-11-27 12:33 | 25 | [Efsane Cuma'da yurt dışından ya da turist mağazası](https://www.instagram.com/p/DgPXdwEjdiK/) | 116 | 47 | %4,3 | %0,0 | 0 | 1 |
 | 2026-11-26 12:32 | 23 | [say, tell, speak, talk: hepsi 'söylemek' ama kulla](https://www.instagram.com/p/DgMyqCFj8eC/) | 142 | 49 | %2,0 | %0,0 | 0 | 0 |
 | 2026-11-25 12:32 | 21 | [Make mi, do mu? 🤔 Ortaya bir şey çıkıyorsa make, g](https://www.instagram.com/p/DgKN2bsmt2z/) | 204 | 65 | %1,5 | %0,0 | 0 | 1 |
