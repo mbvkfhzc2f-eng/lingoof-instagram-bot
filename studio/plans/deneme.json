@@ -1,0 +1,321 @@
+[
+ {
+  "id": "d01-hata-thankgod",
+  "template": "hata",
+  "hook": "Final sonucu geldi:<br><em>1 hata</em> var.",
+  "wrong": "Thanks God, I passed!",
+  "fix": "Thank God, I passed!",
+  "explain": "Çok şükür: <b>Thank God</b>. <b>Thanks God</b> değil!",
+  "cover": "‘Thanks God’<br><em>doğru mu?</em>",
+  "kind": "reels"
+ },
+ {
+  "id": "d02-nasil-hosbulduk",
+  "template": "nasil",
+  "hook": "‘Hoş bulduk’<br><em>nasıl denir?</em>",
+  "literal": "We found it nice!",
+  "options": [
+   {
+    "en": "Good to be back!",
+    "tr": "Dönünce"
+   },
+   {
+    "en": "Good to see you!",
+    "tr": "Karşılanınca"
+   },
+   {
+    "en": "Great to be here!",
+    "tr": "İlk kez gelince"
+   }
+  ],
+  "cover": "‘Hoş bulduk’<br><em>nasıl denir?</em>",
+  "kind": "reels"
+ },
+ {
+  "id": "d03-quiz-rizz",
+  "template": "quiz",
+  "hook": "‘He's got rizz’<br><em>ne demek?</em>",
+  "options": [
+   "Karizması var.",
+   "Pirinci var."
+  ],
+  "answer": 0,
+  "explain": "<b>rizz</b> = karizma, etkileme yeteneği. <b>charisma</b>'dan geliyor.",
+  "cover": "‘Rizz’<br><em>ne demek?</em>",
+  "kind": "reels"
+ },
+ {
+  "id": "d04-urun-order",
+  "template": "urun",
+  "hook": "Barista sensin.<br><em>Goof baksın.</em>",
+  "sentence": "Can I get a name <span class='blank'></span> the order?",
+  "options": [
+   "for",
+   "to",
+   "at"
+  ],
+  "pick": 1,
+  "right": 0,
+  "fix": "Can I get a name <b style='color:var(--ok-l)'>for</b> the order?",
+  "explain": "Barista sorusu: <b>a name for the order</b>.",
+  "scene": "scene_daily",
+  "features": [
+   "Her hata Türkçe açıklanır",
+   "Goof'la sesli prova",
+   "Work & Travel yolu"
+  ],
+  "cover": "Barista<br><em>sorusu</em>",
+  "kind": "reels"
+ },
+ {
+  "id": "d05-pov-professor",
+  "template": "pov",
+  "hook": "POV: Erasmus'ta<br><em>hocana cevap</em>",
+  "them_name": "PROF. MILLER · E-POSTA",
+  "them_avatar": "char_role_b",
+  "them": "Office hours are Tuesday at 2.",
+  "wrong_tag": "HOCAM ÇEVİRİSİ",
+  "wrong": "Okay teacher, thank you!",
+  "right_tag": "DOĞAL CEVAP",
+  "right": "Thanks, Professor Miller!",
+  "explain": "Hocaya <b>teacher</b> denmez: <b>Professor</b> + soyadı.",
+  "cover": "‘Hocam’<br><em>teacher mı?</em>",
+  "kind": "reels"
+ },
+ {
+  "id": "d06-hata-spicy",
+  "template": "hata",
+  "hook": "Kebapçıda<br><em>1 hata</em> var.",
+  "wrong": "Wow, this kebab is so bitter!",
+  "fix": "Wow, this kebab is so spicy!",
+  "explain": "Biber acısı: <b>spicy</b>. <b>bitter</b> = kahve, ilaç acısı.",
+  "goof_size": 360,
+  "cover": "‘Acı’<br><em>bitter mı?</em>",
+  "kind": "reels"
+ },
+ {
+  "id": "d07-nasil-hayirdir",
+  "template": "nasil",
+  "hook": "‘Hayırdır?’<br><em>nasıl denir?</em>",
+  "literal": "Is it charity?",
+  "options": [
+   {
+    "en": "What's up?",
+    "tr": "Bir şey mi oldu?"
+   },
+   {
+    "en": "Is everything okay?",
+    "tr": "Her şey yolunda mı?"
+   },
+   {
+    "en": "What's going on?",
+    "tr": "Neler oluyor?"
+   }
+  ],
+  "cover": "‘Hayırdır?’<br><em>nasıl denir?</em>",
+  "kind": "reels"
+ },
+ {
+  "id": "d08-quiz-ick",
+  "template": "quiz",
+  "hook": "‘The ick’<br><em>ne demek?</em>",
+  "options": [
+   "Hasta olmak",
+   "Bir anda soğumak"
+  ],
+  "answer": 1,
+  "explain": "<b>the ick</b> = bir anda soğumak, itici gelmek.",
+  "cover": "‘The ick’<br><em>ne demek?</em>",
+  "kind": "reels"
+ },
+ {
+  "id": "d09-urun-onmyway",
+  "template": "urun",
+  "hook": "Mesajı tamamla.<br><em>Goof baksın.</em>",
+  "sentence": "Sorry, I'm <span class='blank'></span> my way!",
+  "options": [
+   "on",
+   "in",
+   "at"
+  ],
+  "pick": 1,
+  "right": 0,
+  "fix": "Sorry, I'm <b style='color:var(--ok-l)'>on</b> my way!",
+  "explain": "Yoldayım: <b>I'm on my way</b>. <b>in</b> değil.",
+  "scene": "scene_daily",
+  "features": [
+   "Her hata Türkçe açıklanır",
+   "Goof'la sesli prova",
+   "Work & Travel yolu"
+  ],
+  "cover": "‘Yoldayım’<br><em>nasıl yazılır?</em>",
+  "kind": "reels"
+ },
+ {
+  "id": "d10-pov-buyrun",
+  "template": "pov",
+  "hook": "POV: Erasmus'ta<br><em>Türk gecesi</em>",
+  "them_name": "SOFIA · İSPANYA",
+  "them_avatar": "char_sofia",
+  "them": "Is this baklava? Can I try?",
+  "wrong_tag": "ÇOK DÜZ",
+  "wrong": "Yes. Take it.",
+  "right": "Of course! Help yourself!",
+  "explain": "Bizim <b>buyrun</b>: <b>Help yourself!</b> Çekinme, al demek.",
+  "cover": "‘Buyrun!’<br><em>nasıl denir?</em>",
+  "kind": "reels"
+ },
+ {
+  "id": "d11-hata-meeting",
+  "template": "hata",
+  "hook": "Toplantı isterken<br><em>1 hata</em> var.",
+  "wrong": "Can we make a meeting?",
+  "fix": "Can we set up a meeting?",
+  "explain": "Toplantı ayarlamak: <b>set up a meeting</b>. <b>make</b> değil.",
+  "goof_size": 360,
+  "cover": "‘Toplantı yapalım’<br><em>nasıl denir?</em>",
+  "kind": "reels"
+ },
+ {
+  "id": "d12-nasil-rezil",
+  "template": "nasil",
+  "hook": "‘Rezil oldum’<br><em>nasıl denir?</em>",
+  "literal": "I became disgraced!",
+  "hook_size": 100,
+  "options": [
+   {
+    "en": "So embarrassing!",
+    "tr": "Rezil oldum!"
+   },
+   {
+    "en": "I wanted to vanish.",
+    "tr": "Yer yarılsın!"
+   },
+   {
+    "en": "I'm so embarrassed.",
+    "tr": "Çok utandım."
+   }
+  ],
+  "cover": "‘Rezil oldum’<br><em>nasıl denir?</em>",
+  "kind": "reels"
+ },
+ {
+  "id": "d13-quiz-bet",
+  "template": "quiz",
+  "hook": "‘Library at 8?’<br><em>‘Bet.’</em>",
+  "options": [
+   "Bahse girerim.",
+   "Tamam, anlaştık."
+  ],
+  "answer": 1,
+  "explain": "Mesajda <b>Bet.</b> = tamam, olur. Bahisle ilgisi yok.",
+  "cover": "‘Bet.’<br><em>ne demek?</em>",
+  "kind": "reels"
+ },
+ {
+  "id": "d14-urun-swap",
+  "template": "urun",
+  "hook": "Vardiya değiş.<br><em>Goof baksın.</em>",
+  "sentence": "Could I swap shifts <span class='blank'></span> Leo?",
+  "options": [
+   "with",
+   "to",
+   "for"
+  ],
+  "pick": 1,
+  "right": 0,
+  "fix": "Could I swap shifts <b style='color:var(--ok-l)'>with</b> Leo?",
+  "explain": "Vardiya değişmek: <b>swap shifts with</b> biri.",
+  "scene": "scene_career",
+  "features": [
+   "Her hata Türkçe açıklanır",
+   "Goof'la sesli prova",
+   "Work & Travel yolu"
+  ],
+  "cover": "Vardiya<br><em>değişmek</em>",
+  "kind": "reels"
+ },
+ {
+  "id": "d15-nasil-kafadengi",
+  "template": "nasil",
+  "hook": "‘Kafa dengi’<br><em>nasıl denir?</em>",
+  "literal": "Head balanced!",
+  "hook_size": 100,
+  "options": [
+   {
+    "en": "We just click.",
+    "tr": "Hemen anlaştık."
+   },
+   {
+    "en": "My kind of person!",
+    "tr": "Tam benlik biri!"
+   },
+   {
+    "en": "She gets me.",
+    "tr": "Beni anlıyor."
+   }
+  ],
+  "cover": "‘Kafa dengi’<br><em>nasıl denir?</em>",
+  "kind": "reels"
+ },
+ {
+  "id": "d16-pov-quitegood",
+  "template": "pov",
+  "hook": "POV: İngiliz hocan<br><em>ödevine baktı</em>",
+  "them_name": "MR HUGHES · LONDRA",
+  "them_avatar": "char_role_c",
+  "them": "Your essay is quite good.",
+  "wrong_tag": "ÇOK SEVİNDİ",
+  "wrong": "So it's perfect? Thanks!",
+  "right": "Thanks! What could I improve?",
+  "explain": "İngiltere'de <b>quite good</b> çoğu zaman 'fena değil' demek.",
+  "cover": "‘Quite good’<br><em>övgü mü?</em>",
+  "kind": "reels"
+ },
+ {
+  "id": "d17-hata-thirdyear",
+  "template": "hata",
+  "hook": "Mülakatta<br><em>1 hata</em> var.",
+  "wrong": "I'm a third class student.",
+  "fix": "I'm a third-year student.",
+  "explain": "3. sınıf: <b>third-year</b>. <b>class</b> ders ya da şube demek.",
+  "cover": "‘3. sınıfım’<br><em>nasıl denir?</em>",
+  "kind": "reels"
+ },
+ {
+  "id": "d18-quiz-lowkey",
+  "template": "quiz",
+  "hook": "‘Lowkey’<br><em>ne demek?</em>",
+  "options": [
+   "Çok, aşırı",
+   "İçten içe, biraz"
+  ],
+  "answer": 1,
+  "explain": "<b>lowkey</b> = içten içe, belli etmeden. Tersi: <b>highkey</b>.",
+  "cover": "‘Lowkey’<br><em>ne demek?</em>",
+  "kind": "reels"
+ },
+ {
+  "id": "d19-nasil-niceyillara",
+  "template": "nasil",
+  "hook": "‘Nice yıllara!’<br><em>nasıl denir?</em>",
+  "literal": "To nice years!",
+  "hook_size": 100,
+  "options": [
+   {
+    "en": "Happy New Year!",
+    "tr": "Gece yarısı"
+   },
+   {
+    "en": "Here's to 2027!",
+    "tr": "Kadeh kaldırırken"
+   },
+   {
+    "en": "To many more!",
+    "tr": "Doğum gününde"
+   }
+  ],
+  "cover": "‘Nice yıllara!’<br><em>nasıl denir?</em>",
+  "kind": "reels"
+ }
+]

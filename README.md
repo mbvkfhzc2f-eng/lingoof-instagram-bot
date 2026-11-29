@@ -80,7 +80,7 @@ ve kodlama kurallarını bir kalite kapısı denetler. Ayrıntı: `studio/README
 
 ## Takvim
 
-Haftada 7 ana gönderi: Pzt, Çar, Cum, Paz 19:30 reels; Sal, Per, Cmt 12:30 carousel. Sal, Per, Cmt 20:30 deneme reels.
+Haftada 7 ana gönderi: Pzt, Çar, Cum, Paz 19:30 reels; Sal, Per, Cmt 12:30 carousel. **Her gün 20:30'da deneme reels** (29 Kasım kararı: her gün en az bir deneme; pazartesi, çarşamba, cuma, pazar ve 30–31 Aralık denemeleri `studio/plans/deneme.py`). Deneme reels önce takip etmeyenlere gider; hangi biçimin tuttuğu `insights.md`'deki deneme sütunuyla izlenir.
 
 ## İstatistikler
 
