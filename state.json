@@ -501,6 +501,17 @@
    "at": "2026-12-12T12:32:09+03:00",
    "kind": "carousel",
    "permalink": "https://www.instagram.com/p/Dg1_YefD1uP/"
+  },
+  "168": {
+   "id": "18138667144815686",
+   "at": "2026-12-12T20:32:04+03:00",
+   "kind": "reels",
+   "audio": {
+    "id": "496700212782181",
+    "title": "Lofi Magic · Ella Joy Meir",
+    "artist": ""
+   },
+   "permalink": "https://www.instagram.com/reel/Dg22OsPAPaa/"
   }
  },
  "skipped": [
@@ -540,7 +551,8 @@
   "8344195318938437",
   "227413921723384",
   "594550719516913",
-  "622819303274042"
+  "622819303274042",
+  "496700212782181"
  ],
  "missed": [
   {
