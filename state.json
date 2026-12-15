@@ -564,6 +564,17 @@
    "at": "2026-12-15T12:31:53+03:00",
    "kind": "carousel",
    "permalink": "https://www.instagram.com/p/Dg9tvKMD7mU/"
+  },
+  "172": {
+   "id": "18611234365069001",
+   "at": "2026-12-15T20:31:55+03:00",
+   "kind": "reels",
+   "audio": {
+    "id": "2488847887958999",
+    "title": "Euphoria · Giulio Cercato",
+    "artist": ""
+   },
+   "permalink": "https://www.instagram.com/reel/Dg-kndVp8QG/"
   }
  },
  "skipped": [
@@ -608,7 +619,8 @@
   "8856427164403238",
   "589255880851305",
   "375041336265506",
-  "1388161098514399"
+  "1388161098514399",
+  "2488847887958999"
  ],
  "missed": [
   {
