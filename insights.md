@@ -1,20 +1,20 @@
 # @lingoof.app istatistikleri
 
-Güncelleme: 23.12.2026 02:14 (Türkiye saati)
+Güncelleme: 23.12.2026 09:10 (Türkiye saati)
 
 ## Hesap
 
 - Takipçi: 322 · gönderi: 76
-- Son 7 gün: görüntüleme 7.231, erişim 3.907, etkileşim 197, takip 24, takipten çıkma 5, profil linki dokunuşu 0
-- Son 28 gün: görüntüleme 21.363, erişim 8.897, etkileşim 671
+- Son 7 gün: görüntüleme 7.941, erişim 4.764, etkileşim 195, takip 20, takipten çıkma 4, profil linki dokunuşu 0
+- Son 28 gün: görüntüleme 21.945, erişim 9.637, etkileşim 658
 
 ## Son reels (LRS: son 30 reels'e göre; 0 ortalama, + iyi)
 
 | Tarih | # | İlk satır | İzlenme | Erişim | Ort. izlenme | İzlenme oranı | İlk 3 sn kalma | Paylaşım/erişim | Kayıt/erişim | LRS |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-22 20:32 | 182 | [Yabancı arkadaşına uzun bir mesaj attın, cevap: “k](https://www.instagram.com/reel/DhQmKTlKvJz/) | 1.413 | 1.072 | 5.7 sn | %55,7 | %47,8 | %0,2 | %0,4 | 1.07 |
+| 2026-12-22 20:32 | 182 | [Yabancı arkadaşına uzun bir mesaj attın, cevap: “k](https://www.instagram.com/reel/DhQmKTlKvJz/) | 1.418 | 1.075 | 5.7 sn | %55,8 | %47,9 | %0,2 | %0,4 | 1.07 |
 | 2026-12-21 20:32 | 208 | [Arkadaşın yazdı: “Library at 8?” Cevap: “Bet.” 🤝](https://www.instagram.com/reel/DhOBZS0iQbk/) | 75 | 68 | 1.4 sn | %14,8 | %7,1 | %0,0 | %0,0 | -0.99 |
-| 2026-12-21 19:32 | 180 | [“Ev arkadaşım” derken “my home friend” deme 🏠](https://www.instagram.com/reel/DhN6g2hz5Cy/) | 577 | 520 | 2.1 sn | %19,8 | %16,8 | %0,0 | %0,8 | -0.42 |
+| 2026-12-21 19:32 | 180 | [“Ev arkadaşım” derken “my home friend” deme 🏠](https://www.instagram.com/reel/DhN6g2hz5Cy/) | 579 | 522 | 2.1 sn | %19,7 | %16,8 | %0,0 | %0,8 | -0.42 |
 | 2026-12-20 20:33 | 207 | [Herkesin önünde düştün, mesajı yanlış gruba attın,](https://www.instagram.com/reel/DhLcqsSTf5-/) | 130 | 112 | 2.6 sn | %28,8 | %22,2 | %0,0 | %0,9 | -0.13 |
 | 2026-12-20 19:33 | 179 | [Londra'da kapıyı tuttun, adam “Cheers!” dedi. Kade](https://www.instagram.com/reel/DhLVzOvzvwV/) | 271 | 213 | 2.5 sn | %27,9 | %16,8 | %0,0 | %0,5 | -0.12 |
 | 2026-12-19 20:32 | 178 | [“Beni gaza getir” İngilizcede nasıl denir? İngiliz](https://www.instagram.com/reel/DhI3yx6hPuG/) | 117 | 100 | 2.6 sn | %30,4 | %28,8 | %0,0 | %1,0 | 0.07 |
@@ -47,10 +47,10 @@ Güncelleme: 23.12.2026 02:14 (Türkiye saati)
 
 | Tarih | # | İlk satır | Görüntüleme | Erişim | Kayıt/erişim | Paylaşım/erişim | Takip | Profil ziyareti |
 |---|---|---|---|---|---|---|---|---|
-| 2026-12-22 12:32 | 181 | [“SS at”, “konum at”, “ses at”... Her gün dediğimiz](https://www.instagram.com/p/DhPvT9JFMTh/) | 106 | 36 | %0,0 | %0,0 | 0 | 0 |
+| 2026-12-22 12:32 | 181 | [“SS at”, “konum at”, “ses at”... Her gün dediğimiz](https://www.instagram.com/p/DhPvT9JFMTh/) | 119 | 40 | %0,0 | %0,0 | 0 | 0 |
 | 2026-12-19 12:32 | 177 | [Erasmus 2027–28 başvuru dönemi birçok üniversitede](https://www.instagram.com/p/DhIA8KMmqzY/) | 1.369 | 940 | %1,4 | %0,6 | 0 | 4 |
-| 2026-12-17 12:32 | 174 | [Ofiste, e-postada, Slack'te her gün duyacağın 5 ph](https://www.instagram.com/p/DhC3U0tCVpr/) | 207 | 70 | %0,0 | %0,0 | 0 | 1 |
-| 2026-12-15 12:32 | 171 | [İş e-postasındaki kibar kalıpların arkasında bamba](https://www.instagram.com/p/Dg9tvKMD7mU/) | 155 | 63 | %0,0 | %0,0 | 0 | 1 |
+| 2026-12-17 12:32 | 174 | [Ofiste, e-postada, Slack'te her gün duyacağın 5 ph](https://www.instagram.com/p/DhC3U0tCVpr/) | 209 | 70 | %0,0 | %0,0 | 0 | 1 |
+| 2026-12-15 12:32 | 171 | [İş e-postasındaki kibar kalıpların arkasında bamba](https://www.instagram.com/p/Dg9tvKMD7mU/) | 156 | 64 | %0,0 | %0,0 | 0 | 1 |
 | 2026-12-12 12:33 | 167 | [Dizide, TikTok'ta, yabancı arkadaşlarının mesajlar](https://www.instagram.com/p/Dg1_YefD1uP/) | 231 | 92 | %0,0 | %0,0 | 0 | 2 |
 | 2026-12-10 12:32 | 164 | [Work & Travel vize görüşmesine hazırlanıyorsan kay](https://www.instagram.com/p/Dgw1xcoEQoK/) | 177 | 65 | %1,5 | %1,5 | 0 | 0 |
 | 2026-12-08 12:32 | 161 | [Yabancı arkadaşın “ngl”, “wyd”, “lmk” yazdı ve sen](https://www.instagram.com/p/DgrsMFAnNQ5/) | 156 | 50 | %2,0 | %2,0 | 0 | 0 |
