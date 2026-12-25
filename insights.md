@@ -1,39 +1,39 @@
 # @lingoof.app istatistikleri
 
-Güncelleme: 25.12.2026 09:18 (Türkiye saati)
+Güncelleme: 25.12.2026 16:58 (Türkiye saati)
 
 ## Hesap
 
-- Takipçi: 327 · gönderi: 77
-- Son 7 gün: görüntüleme 8.714, erişim 4.532, etkileşim 271, takip 22, takipten çıkma 5, profil linki dokunuşu 0
-- Son 28 gün: görüntüleme 24.425, erişim 10.742, etkileşim 717
+- Takipçi: 328 · gönderi: 77
+- Son 7 gün: görüntüleme 8.724, erişim 4.532, etkileşim 271, takip 22, takipten çıkma 5, profil linki dokunuşu 0
+- Son 28 gün: görüntüleme 24.435, erişim 10.742, etkileşim 717
 
 ## Son reels (LRS: son 30 reels'e göre; 0 ortalama, + iyi)
 
 | Tarih | # | İlk satır | İzlenme | Erişim | Ort. izlenme | İzlenme oranı | İlk 3 sn kalma | Paylaşım/erişim | Kayıt/erişim | LRS |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-25 00:41 | 185 | [Aynı cümle, iki seviye: B1 vs C1 📈](https://www.instagram.com/reel/DhWMPoHzsIA/) | 1.349 | 1.101 | 3.5 sn | %30,9 | %23,6 | %0,2 | %1,2 | 0.22 |
+| 2026-12-25 00:41 | 185 | [Aynı cümle, iki seviye: B1 vs C1 📈](https://www.instagram.com/reel/DhWMPoHzsIA/) | 1.352 | 1.105 | 3.5 sn | %30,9 | %23,6 | %0,2 | %1,2 | 0.21 |
 | 2026-12-23 20:31 | 209 | [Work & Travel'da hafta sonu boş gün mü lazım? Müdü](https://www.instagram.com/reel/DhTKyMjhXmd/) | 113 | 108 | 2.1 sn | %17,0 | %17,6 | %0,0 | %0,0 | -0.71 |
 | 2026-12-22 20:32 | 182 | [Yabancı arkadaşına uzun bir mesaj attın, cevap: “k](https://www.instagram.com/reel/DhQmKTlKvJz/) | 1.429 | 1.084 | 5.7 sn | %55,6 | %47,6 | %0,2 | %0,4 | 1.11 |
 | 2026-12-21 20:32 | 208 | [Arkadaşın yazdı: “Library at 8?” Cevap: “Bet.” 🤝](https://www.instagram.com/reel/DhOBZS0iQbk/) | 75 | 68 | 1.4 sn | %14,8 | %7,1 | %0,0 | %0,0 | -0.98 |
-| 2026-12-21 19:32 | 180 | [“Ev arkadaşım” derken “my home friend” deme 🏠](https://www.instagram.com/reel/DhN6g2hz5Cy/) | 599 | 540 | 2.1 sn | %20,1 | %16,8 | %0,0 | %0,7 | -0.4 |
+| 2026-12-21 19:32 | 180 | [“Ev arkadaşım” derken “my home friend” deme 🏠](https://www.instagram.com/reel/DhN6g2hz5Cy/) | 600 | 542 | 2.1 sn | %20,2 | %17,0 | %0,0 | %0,7 | -0.4 |
 | 2026-12-20 20:33 | 207 | [Herkesin önünde düştün, mesajı yanlış gruba attın,](https://www.instagram.com/reel/DhLcqsSTf5-/) | 130 | 112 | 2.6 sn | %28,8 | %22,2 | %0,0 | %0,9 | -0.1 |
-| 2026-12-20 19:33 | 179 | [Londra'da kapıyı tuttun, adam “Cheers!” dedi. Kade](https://www.instagram.com/reel/DhLVzOvzvwV/) | 273 | 215 | 2.5 sn | %27,8 | %16,7 | %0,0 | %0,5 | -0.11 |
+| 2026-12-20 19:33 | 179 | [Londra'da kapıyı tuttun, adam “Cheers!” dedi. Kade](https://www.instagram.com/reel/DhLVzOvzvwV/) | 273 | 216 | 2.5 sn | %27,8 | %16,7 | %0,0 | %0,5 | -0.12 |
 | 2026-12-19 20:32 | 178 | [“Beni gaza getir” İngilizcede nasıl denir? İngiliz](https://www.instagram.com/reel/DhI3yx6hPuG/) | 117 | 100 | 2.6 sn | %30,4 | %28,8 | %0,0 | %1,0 | 0.1 |
 | 2026-12-18 20:32 | 206 | [“Toplantı yapalım mı?” derken “make a meeting” dem](https://www.instagram.com/reel/DhGTBWqufoG/) | 108 | 94 | 1.5 sn | %13,6 | %4,0 | %0,0 | %0,0 | -1.07 |
 | 2026-12-18 19:32 | 176 | [“Cuma'ya kadar gönderir misin?” derken until değil](https://www.instagram.com/reel/DhGMIV0p736/) | 234 | 197 | 2.0 sn | %19,7 | %11,2 | %0,0 | %0,5 | -0.42 |
 | 2026-12-17 20:33 | 175 | [Biri sana “Go touch grass” dediyse bahçeye çağırmı](https://www.instagram.com/reel/DhDuQrIMsIT/) | 1.419 | 1.159 | 5.9 sn | %57,1 | %40,2 | %0,2 | %0,4 | 0.96 |
 | 2026-12-16 20:32 | 205 | [Erasmus'ta Türk gecesi: masada baklava, börek, sar](https://www.instagram.com/reel/DhBJYzjsdRC/) | 129 | 106 | 2.7 sn | %28,9 | %17,8 | %0,0 | %0,0 | -0.37 |
 | 2026-12-16 19:32 | 173 | [E-postada “Per my last email” görürsen teşekkür et](https://www.instagram.com/reel/DhBChtwTfIv/) | 192 | 160 | 2.0 sn | %18,8 | %14,3 | %0,0 | %0,6 | -0.4 |
-| 2026-12-15 22:09 |  | [“İngilizce anlıyorum ama konuşamıyorum” diyenler b](https://www.instagram.com/reel/Dg-vqXno8KQ/) | 1.262 | 1.006 | 2.8 sn | – | %12,7 | %0,5 | %0,4 | 0.13 |
-| 2026-12-15 20:32 | 172 | [“Laf sokmak” İngilizcede “insert a word” değil 😄](https://www.instagram.com/reel/Dg-kndVp8QG/) | 131 | 108 | 2.6 sn | %29,8 | %17,6 | %0,0 | %0,9 | -0.16 |
+| 2026-12-15 22:09 |  | [“İngilizce anlıyorum ama konuşamıyorum” diyenler b](https://www.instagram.com/reel/Dg-vqXno8KQ/) | 1.265 | 1.008 | 2.8 sn | – | %12,8 | %0,5 | %0,4 | 0.14 |
+| 2026-12-15 20:32 | 172 | [“Laf sokmak” İngilizcede “insert a word” değil 😄](https://www.instagram.com/reel/Dg-kndVp8QG/) | 131 | 108 | 2.5 sn | %29,6 | %16,7 | %0,0 | %0,9 | -0.18 |
 | 2026-12-14 20:33 | 204 | [Geç kaldın, mesaj atıyorsun: “I'm ___ my way!” 🏃](https://www.instagram.com/reel/Dg7_4PGBO8l/) | 108 | 96 | 2.9 sn | %25,5 | %26,5 | %0,0 | %0,0 | -0.27 |
-| 2026-12-14 19:32 | 170 | [FOMO'yu biliyorsun: fear of missing out, bir şeyle](https://www.instagram.com/reel/Dg74-O5shIl/) | 179 | 154 | 2.7 sn | %23,3 | %19,9 | %0,0 | %0,7 | -0.06 |
+| 2026-12-14 19:32 | 170 | [FOMO'yu biliyorsun: fear of missing out, bir şeyle](https://www.instagram.com/reel/Dg74-O5shIl/) | 179 | 154 | 2.7 sn | %23,3 | %19,9 | %0,0 | %0,7 | -0.05 |
 | 2026-12-13 20:32 | 203 | [İlk buluşma güzel gidiyordu, sonra ağzı açık yemek](https://www.instagram.com/reel/Dg5bBq-B_Zd/) | 155 | 114 | 5.3 sn | %59,4 | %39,5 | %0,0 | %0,0 | 0.77 |
 | 2026-12-13 19:32 | 169 | [Work & Travel ya da iş mülakatında: “experience ab](https://www.instagram.com/reel/Dg5ULHHzK6A/) | 205 | 146 | 1.8 sn | %14,2 | %13,7 | %0,0 | %0,7 | -0.46 |
 | 2026-12-12 20:32 | 168 | [Biri sana “unc” dediyse amcası olduğunu düşünmüyor](https://www.instagram.com/reel/Dg22OsPAPaa/) | 439 | 322 | 4.4 sn | %47,5 | %29,5 | %0,0 | %0,6 | 0.48 |
 | 2026-12-11 20:33 | 202 | [Gece ikide arkadaşın arıyor: “Hayırdır?” İngilizce](https://www.instagram.com/reel/Dg0RgeNuADz/) | 110 | 100 | 2.2 sn | %25,8 | %25,5 | %0,0 | %0,0 | -0.34 |
-| 2026-12-11 19:32 | 166 | [“Bittim” İngilizcede tek kelime değil, üç ayrı cüm](https://www.instagram.com/reel/Dg0KlIbzOEd/) | 473 | 363 | 3.2 sn | %37,2 | %24,1 | %0,5 | %2,8 | 1.19 |
+| 2026-12-11 19:32 | 166 | [“Bittim” İngilizcede tek kelime değil, üç ayrı cüm](https://www.instagram.com/reel/Dg0KlIbzOEd/) | 474 | 363 | 3.2 sn | %37,1 | %24,0 | %0,5 | %2,8 | 1.19 |
 | 2026-12-10 20:32 | 165 | [“It's giving…” “veriyor” demek değil 😄](https://www.instagram.com/reel/Dgxsn5-K31M/) | 128 | 108 | 4.0 sn | %38,0 | %29,0 | %1,8 | %0,0 | 1.46 |
 | 2026-12-09 20:32 | 201 | [Türkçede “acı” iki ayrı şey, İngilizcede iki ayrı ](https://www.instagram.com/reel/DgvH2OMGXB0/) | 166 | 133 | 4.1 sn | %37,6 | %26,0 | %0,0 | %0,8 | 0.15 |
 | 2026-12-09 19:32 | 163 | [“Sana ses atarım” derken “throw” deme 😄 İngilizced](https://www.instagram.com/reel/DgvA_w4jan5/) | 221 | 178 | 2.6 sn | %24,2 | %20,4 | %0,0 | %1,1 | 0.06 |
@@ -48,9 +48,9 @@ Güncelleme: 25.12.2026 09:18 (Türkiye saati)
 | Tarih | # | İlk satır | Görüntüleme | Erişim | Kayıt/erişim | Paylaşım/erişim | Takip | Profil ziyareti |
 |---|---|---|---|---|---|---|---|---|
 | 2026-12-22 12:32 | 181 | [“SS at”, “konum at”, “ses at”... Her gün dediğimiz](https://www.instagram.com/p/DhPvT9JFMTh/) | 151 | 54 | %0,0 | %0,0 | 0 | 0 |
-| 2026-12-19 12:32 | 177 | [Erasmus 2027–28 başvuru dönemi birçok üniversitede](https://www.instagram.com/p/DhIA8KMmqzY/) | 1.393 | 947 | %1,4 | %0,6 | 0 | 4 |
-| 2026-12-17 12:32 | 174 | [Ofiste, e-postada, Slack'te her gün duyacağın 5 ph](https://www.instagram.com/p/DhC3U0tCVpr/) | 221 | 72 | %0,0 | %0,0 | 0 | 1 |
-| 2026-12-15 12:32 | 171 | [İş e-postasındaki kibar kalıpların arkasında bamba](https://www.instagram.com/p/Dg9tvKMD7mU/) | 177 | 71 | %0,0 | %0,0 | 0 | 1 |
+| 2026-12-19 12:32 | 177 | [Erasmus 2027–28 başvuru dönemi birçok üniversitede](https://www.instagram.com/p/DhIA8KMmqzY/) | 1.395 | 947 | %1,4 | %0,6 | 0 | 4 |
+| 2026-12-17 12:32 | 174 | [Ofiste, e-postada, Slack'te her gün duyacağın 5 ph](https://www.instagram.com/p/DhC3U0tCVpr/) | 226 | 73 | %0,0 | %0,0 | 0 | 1 |
+| 2026-12-15 12:32 | 171 | [İş e-postasındaki kibar kalıpların arkasında bamba](https://www.instagram.com/p/Dg9tvKMD7mU/) | 180 | 72 | %0,0 | %0,0 | 0 | 1 |
 | 2026-12-12 12:33 | 167 | [Dizide, TikTok'ta, yabancı arkadaşlarının mesajlar](https://www.instagram.com/p/Dg1_YefD1uP/) | 237 | 96 | %0,0 | %0,0 | 0 | 2 |
 | 2026-12-10 12:32 | 164 | [Work & Travel vize görüşmesine hazırlanıyorsan kay](https://www.instagram.com/p/Dgw1xcoEQoK/) | 179 | 67 | %1,5 | %1,5 | 0 | 0 |
 | 2026-12-08 12:32 | 161 | [Yabancı arkadaşın “ngl”, “wyd”, “lmk” yazdı ve sen](https://www.instagram.com/p/DgrsMFAnNQ5/) | 156 | 50 | %2,0 | %2,0 | 0 | 0 |
