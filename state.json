@@ -757,6 +757,17 @@
    "at": "2026-12-26T17:48:59+03:00",
    "kind": "carousel",
    "permalink": "https://www.instagram.com/p/DhamwfGFM82/"
+  },
+  "188": {
+   "id": "18121431536173630",
+   "at": "2026-12-26T22:20:54+03:00",
+   "kind": "reels",
+   "audio": {
+    "id": "1077180373816205",
+    "title": "Jingle Bass · Chela Rivas",
+    "artist": ""
+   },
+   "permalink": "https://www.instagram.com/reel/DhbF50khpib/"
   }
  },
  "skipped": [
@@ -819,7 +830,8 @@
   "8344195318938437",
   "1388161098514399",
   "322565551554019",
-  "593371403855914"
+  "593371403855914",
+  "1077180373816205"
  ],
  "missed": [
   {
