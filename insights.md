@@ -1,12 +1,12 @@
 # @lingoof.app istatistikleri
 
-Güncelleme: 26.12.2026 02:01 (Türkiye saati)
+Güncelleme: 26.12.2026 09:06 (Türkiye saati)
 
 ## Hesap
 
 - Takipçi: 327 · gönderi: 77
-- Son 7 gün: görüntüleme 8.724, erişim 4.532, etkileşim 271, takip 26, takipten çıkma 5, profil linki dokunuşu 0
-- Son 28 gün: görüntüleme 24.435, erişim 10.742, etkileşim 717
+- Son 7 gün: görüntüleme 8.483, erişim 4.399, etkileşim 267, takip 16, takipten çıkma 4, profil linki dokunuşu 0
+- Son 28 gün: görüntüleme 23.987, erişim 10.720, etkileşim 692
 
 ## Son reels (LRS: son 30 reels'e göre; 0 ortalama, + iyi)
 
@@ -40,14 +40,14 @@ Güncelleme: 26.12.2026 02:01 (Türkiye saati)
 | 2026-12-09 19:32 | 163 | [“Sana ses atarım” derken “throw” deme 😄 İngilizced](https://www.instagram.com/reel/DgvA_w4jan5/) | 221 | 178 | 2.6 sn | %24,2 | %20,4 | %0,0 | %1,1 | 0.07 |
 | 2026-12-08 20:32 | 162 | [Ders kitabı İngilizcesi vs 2026 İngilizcesi 📘📱](https://www.instagram.com/reel/DgsjDc8jUdE/) | 704 | 604 | 2.7 sn | %25,1 | %17,1 | %0,2 | %1,5 | 0.1 |
 | 2026-12-07 20:32 | 200 | [Bizdeki “hocam” İngilizcede “teacher” olmuyor 🙅 Ün](https://www.instagram.com/reel/Dgp-RpFGTqE/) | 115 | 95 | 2.3 sn | %24,4 | %10,1 | %0,0 | %1,1 | -0.34 |
-| 2026-12-07 19:32 | 160 | [Toplantıda müdürün “Let's take this offline” dedi.](https://www.instagram.com/reel/Dgp3Zbvjl6X/) | 230 | 191 | 1.9 sn | %18,6 | %6,8 | %0,0 | %1,1 | -0.31 |
+| 2026-12-07 19:32 | 160 | [Toplantıda müdürün “Let's take this offline” dedi.](https://www.instagram.com/reel/Dgp3Zbvjl6X/) | 230 | 192 | 1.9 sn | %18,6 | %6,8 | %0,0 | %1,0 | -0.32 |
 | 2026-12-06 20:32 | 199 | [Work & Travel'da kafede çalışıyorsan bu soruyu gün](https://www.instagram.com/reel/DgnZea1DxNC/) | 125 | 111 | 2.9 sn | %23,1 | %15,2 | %0,0 | %0,0 | -0.6 |
 
 ## Son carousel ve görseller
 
 | Tarih | # | İlk satır | Görüntüleme | Erişim | Kayıt/erişim | Paylaşım/erişim | Takip | Profil ziyareti |
 |---|---|---|---|---|---|---|---|---|
-| 2026-12-22 12:32 | 181 | [“SS at”, “konum at”, “ses at”... Her gün dediğimiz](https://www.instagram.com/p/DhPvT9JFMTh/) | 152 | 54 | %0,0 | %0,0 | 0 | 0 |
+| 2026-12-22 12:32 | 181 | [“SS at”, “konum at”, “ses at”... Her gün dediğimiz](https://www.instagram.com/p/DhPvT9JFMTh/) | 155 | 55 | %0,0 | %0,0 | 0 | 0 |
 | 2026-12-19 12:32 | 177 | [Erasmus 2027–28 başvuru dönemi birçok üniversitede](https://www.instagram.com/p/DhIA8KMmqzY/) | 1.395 | 947 | %1,4 | %0,6 | 0 | 4 |
 | 2026-12-17 12:32 | 174 | [Ofiste, e-postada, Slack'te her gün duyacağın 5 ph](https://www.instagram.com/p/DhC3U0tCVpr/) | 226 | 73 | %0,0 | %0,0 | 0 | 1 |
 | 2026-12-15 12:32 | 171 | [İş e-postasındaki kibar kalıpların arkasında bamba](https://www.instagram.com/p/Dg9tvKMD7mU/) | 180 | 72 | %0,0 | %0,0 | 0 | 1 |
