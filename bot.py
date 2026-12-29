@@ -277,13 +277,25 @@ def build(api, ig_id, post, base, timeout, audio=None, media=None):
     return cid
 
 
+def publish(api, ig_id, cid):
+    """Hazır kaydı yayınlar. Instagram "hazır" dedikten sonra bile bazen birkaç saniye "henüz hazır değil" (2207027) diyor.
+    Bu hata gönderinin çıkmadığını söylüyor, o yüzden aynı kaydı kısa aralıkla yeniden denemek güvenli."""
+    for attempt in range(8):
+        try:
+            return api.call('POST', f'{ig_id}/media_publish', {'creation_id': cid})['id']
+        except RuntimeError as e:
+            if '2207027' not in str(e) or attempt == 7:
+                raise
+            time.sleep(15)
+
+
 def post_story(api, ig_id, post, base, timeout):
     """Yayınlanan reels'i takipçilerin Story akışında da gösterir (deneme reels'te yapılmaz: onlar önce takipçi olmayanlara gider).
     Fon müzikli sürüm varsa o kullanılır, çünkü Story'ye Instagram müziği eklenemiyor. Hata olursa ana gönderi etkilenmez."""
     video = post.get('media_fallback') or post['media']
     cid = api.call('POST', f'{ig_id}/media', {'media_type': 'STORIES', 'video_url': base + video})['id']
     wait_ready(api, cid, timeout)
-    return api.call('POST', f'{ig_id}/media_publish', {'creation_id': cid})['id']
+    return publish(api, ig_id, cid)
 
 
 def report(title, msg, level='error'):
@@ -552,7 +564,7 @@ def main():
             report('Müzik eklenemedi', f'#{post["n"]}: {audio["title"]} ({audio["id"]}) → {e}. Kendi müziğiyle paylaşılıyor.', 'warning')
             audio = None
             cid = build(api, ig_id, post, base, timeout, None, post.get('media_fallback'))
-        media_id = api.call('POST', f'{ig_id}/media_publish', {'creation_id': cid})['id']
+        media_id = publish(api, ig_id, cid)
     except RuntimeError as e:
         fail(state, now, post['n'], e)
     entry = {'id': media_id, 'at': now.isoformat(timespec='seconds'), 'kind': post['kind']}
