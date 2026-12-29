@@ -1,8 +1,8 @@
 name: Instagram paylaşımı
 
 on:
-  # GitHub'ın zamanlayıcısı saatlerce gecikebiliyor (Aralık 2026'da 5 saate kadar). Bot bu yüzden erken uyanınca
-  # kapanmaz, sıradaki gönderinin saatini bekler (en çok wait_minutes). Aynı gönderi iki kez gitmez.
+  # Asıl saat "Uyandırma" iş akışında (uyandir.py): bot erken uyanır ve gönderinin saatini bekler (en çok wait_minutes).
+  # Bu zamanlayıcı yedek; GitHub onu günde 3-5 kez, saatlerce gecikmeyle çalıştırıyor. Aynı gönderi iki kez gitmez.
   schedule:
     - cron: '2,17,32,47 * * * *'
   # Kesin saat: Claude'un zamanlanmış görevi paylaşım saatlerinde (12:31 · 19:31) .tick dosyasını güncelleyip push eder.
@@ -18,6 +18,7 @@ on:
         default: dry
 
 permissions:
+  actions: write
   contents: write
 
 concurrency:
@@ -27,7 +28,7 @@ concurrency:
 jobs:
   post:
     runs-on: ubuntu-latest
-    timeout-minutes: 350   # bot sıradaki gönderinin saatini bekleyebilir (config.json: wait_minutes)
+    timeout-minutes: 180   # bot sıradaki gönderinin saatini bekleyebilir (config.json: wait_minutes)
     steps:
       - uses: actions/checkout@v5
         with:
@@ -76,3 +77,9 @@ jobs:
             git commit -m "Paylaşım durumu"
             for i in 1 2 3; do git push && break; git pull --rebase; done
           fi
+
+      - name: Bir sonraki paylaşım için uyandırmayı kur
+        if: always() && (inputs.mode == '' || inputs.mode == 'post' || github.event_name != 'workflow_dispatch')
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: git pull -q --rebase origin main || true; python3 uyandir.py

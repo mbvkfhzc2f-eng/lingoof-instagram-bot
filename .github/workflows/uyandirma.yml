@@ -1,0 +1,39 @@
+name: Uyandırma
+
+# Botun çalar saati (uyandir.py). Bekleme, ortamın "Wait timer" süresiyle yapılır; o sırada makine çalışmaz.
+on:
+  workflow_dispatch:
+    inputs:
+      ortam:
+        description: 'bekle-360 ya da bekle-60'
+        required: true
+        default: bekle-60
+      basladi:
+        description: 'Beklemenin başladığı an (Unix saniyesi)'
+        required: true
+        default: '0'
+
+permissions:
+  actions: write
+  contents: read
+
+concurrency:
+  group: lingoof-uyandirma
+  cancel-in-progress: false
+
+jobs:
+  uyan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    environment:
+      name: ${{ inputs.ortam }}
+      deployment: false
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          ref: main
+      - env:
+          GH_TOKEN: ${{ github.token }}
+          ORTAM: ${{ inputs.ortam }}
+          BASLADI: ${{ inputs.basladi }}
+        run: python3 uyandir.py "$ORTAM" "$BASLADI"
