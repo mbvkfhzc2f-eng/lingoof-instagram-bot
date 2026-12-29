@@ -2,6 +2,7 @@
  "api_version": "v24.0",
  "media_base_url": "auto",
  "grace_hours": 6,
+ "wait_minutes": 310,
  "video_timeout_seconds": 600,
  "cleanup_after_post": true,
  "app_store_url": "https://apps.apple.com/tr/app/lingoof/id6816741034",

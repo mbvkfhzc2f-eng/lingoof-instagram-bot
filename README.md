@@ -3,6 +3,7 @@
 Plandaki (`posts.json`) reels ve carousel'leri Türkiye saatiyle, takvimdeki saatinde Instagram'ın resmi API'siyle paylaşır. GitHub'ın sunucularında ücretsiz çalışır, bilgisayarın açık olması gerekmez.
 
 - Medya dosyaları `media/` klasöründe durur ve deponun GitHub Pages sayfasından yayınlanır; Instagram dosyayı oradan çeker. Paylaşılan gönderinin dosyaları depodan otomatik silinir.
+- Bot saatinden önce uyanır ve bekler (`wait_minutes`), böylece GitHub'ın zamanlayıcısı gecikse de gönderi saatinde çıkar.
 - Aynı gönderi iki kez gitmez. Saati 6 saatten fazla geçen gönderi atlanır ve `state.json` içindeki `missed` listesine yazılır, sonra takvime yeniden yerleştirilir.
 - Bir gönderi 3 kez hata verirse atlanır. Her hata GitHub'da kırmızı uyarı olarak görünür ve sana e-posta gelir.
 - Token üç günde bir otomatik yenilenir.

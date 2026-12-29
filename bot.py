@@ -21,6 +21,7 @@ Yalnızca Python standart kütüphanesi kullanılır.
 """
 import json
 import os
+import subprocess
 import sys
 import time
 import urllib.error
@@ -101,6 +102,16 @@ def slot_time(post):
     d = date.fromisoformat(post['date'])
     hh, mm = (int(x) for x in post['time'].split(':'))
     return datetime(d.year, d.month, d.day, hh, mm, tzinfo=TZ)
+
+
+def queue(posts, state, now, grace):
+    """Bekleyen gönderiler, şimdi paylaşılacaklar ve saati çok geçmiş olanlar."""
+    done = set(state['posted']) | {str(n) for n in state['skipped']}
+    # "hold": true olan gönderiler beklemede: paylaşılmaz, atlanmış da sayılmaz (yeniden render ya da sonraki dönem için)
+    pending = sorted((p for p in posts if str(p['n']) not in done and not p.get('hold')), key=slot_time)
+    due = [p for p in pending if slot_time(p) <= now]
+    fresh = [p for p in due if now - slot_time(p) <= grace]
+    return pending, fresh, [p for p in due if p not in fresh]
 
 
 def media_base(cfg):
@@ -439,7 +450,7 @@ def main():
                 urllib.request.urlretrieve(url, f'olcum/reels_{n}.mp4')
                 try:
                     # 0,25 sn'lik pencerelerde ses seviyesi (dBFS); müziksiz sürümle karşılaştırmak için loga yazılır.
-                    import subprocess, numpy as np, imageio_ffmpeg
+                    import numpy as np, imageio_ffmpeg
                     raw = subprocess.run([imageio_ffmpeg.get_ffmpeg_exe(), '-v', 'error', '-i', f'olcum/reels_{n}.mp4', '-ac', '1', '-ar', '48000', '-f', 'f32le', '-'],
                                          capture_output=True, check=True).stdout
                     x = np.frombuffer(raw, np.float32); w = 12000; k = len(x) // w
@@ -455,12 +466,19 @@ def main():
         report('Plan hatası', f'#{n}: {why}', 'warning')
 
     grace = timedelta(hours=float(cfg.get('grace_hours', 6)))
-    done = set(state['posted']) | {str(n) for n in state['skipped']}
-    # "hold": true olan gönderiler beklemede: paylaşılmaz, atlanmış da sayılmaz (yeniden render ya da sonraki dönem için)
-    pending = sorted((p for p in posts if str(p['n']) not in done and not p.get('hold')), key=slot_time)
-    due = [p for p in pending if slot_time(p) <= now]
-    fresh = [p for p in due if now - slot_time(p) <= grace]
-    stale = [p for p in due if p not in fresh]
+    pending, fresh, stale = queue(posts, state, now, grace)
+    if mode == 'post' and not fresh:
+        # GitHub'ın zamanlayıcısı saatlerce gecikebiliyor. Sıradaki gönderi yakınsa iş akışı kapanmaz, saatini bekler.
+        nxt = next((p for p in pending if slot_time(p) > now), None)
+        left = (slot_time(nxt) - now).total_seconds() if nxt else None
+        if left is not None and left <= 60 * float(cfg.get('wait_minutes', 0)):
+            print(f'#{nxt["n"]} için {slot_time(nxt):%d.%m %H:%M} bekleniyor ({left / 60:.0f} dk)', flush=True)
+            time.sleep(left + 5)
+            # Beklerken plan ya da durum değişmiş olabilir: depo güncellenir, dosyalar yeniden okunur.
+            subprocess.run(['git', 'pull', '--ff-only', 'origin', 'main'], cwd=ROOT)
+            cfg, state, posts = load('config.json', cfg), load('state.json', state), load('posts.json', posts)
+            now = datetime.now(TZ)
+            pending, fresh, stale = queue(posts, state, now, grace)
 
     if mode in ('dry', 'validate'):
         try:

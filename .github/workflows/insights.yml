@@ -11,7 +11,7 @@ permissions:
   contents: write
 
 concurrency:
-  group: instagram-bot
+  group: instagram-istatistik   # paylaşım işi saatlerce bekleyebildiği için ayrı grup
   cancel-in-progress: false
 
 jobs:

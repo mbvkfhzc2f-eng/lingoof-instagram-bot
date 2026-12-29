@@ -1,8 +1,8 @@
 name: Instagram paylaşımı
 
 on:
-  # GitHub'ın zamanlayıcısı gecikebildiği için bot her 15 dakikada bir yoklanır; yalnızca saati gelmiş gönderiyi
-  # paylaşır, aynı gönderi iki kez gitmez. Dakikalar saat başından uzak seçildi.
+  # GitHub'ın zamanlayıcısı saatlerce gecikebiliyor (Aralık 2026'da 5 saate kadar). Bot bu yüzden erken uyanınca
+  # kapanmaz, sıradaki gönderinin saatini bekler (en çok wait_minutes). Aynı gönderi iki kez gitmez.
   schedule:
     - cron: '2,17,32,47 * * * *'
   # Kesin saat: Claude'un zamanlanmış görevi paylaşım saatlerinde (12:31 · 19:31) .tick dosyasını güncelleyip push eder.
@@ -27,7 +27,7 @@ concurrency:
 jobs:
   post:
     runs-on: ubuntu-latest
-    timeout-minutes: 25
+    timeout-minutes: 350   # bot sıradaki gönderinin saatini bekleyebilir (config.json: wait_minutes)
     steps:
       - uses: actions/checkout@v5
         with:
