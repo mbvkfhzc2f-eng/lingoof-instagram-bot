@@ -20,6 +20,7 @@ on:
 permissions:
   actions: write
   contents: write
+  issues: write
 
 concurrency:
   group: instagram-bot
@@ -77,6 +78,18 @@ jobs:
             git commit -m "Paylaşım durumu"
             for i in 1 2 3; do git push && break; git pull --rebase; done
           fi
+
+      - name: Hata olursa haber ver
+        if: failure() && (inputs.mode == '' || inputs.mode == 'post' || github.event_name != 'workflow_dispatch')
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: bash haber.sh hata
+
+      - name: Düzeldiyse kaydı kapat
+        if: success() && (inputs.mode == '' || inputs.mode == 'post' || github.event_name != 'workflow_dispatch')
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: bash haber.sh duzeldi
 
       - name: Bir sonraki paylaşım için uyandırmayı kur
         if: always() && (inputs.mode == '' || inputs.mode == 'post' || github.event_name != 'workflow_dispatch')

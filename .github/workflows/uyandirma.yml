@@ -16,6 +16,7 @@ on:
 permissions:
   actions: write
   contents: read
+  issues: write
 
 concurrency:
   group: lingoof-uyandirma
@@ -37,3 +38,15 @@ jobs:
           ORTAM: ${{ inputs.ortam }}
           BASLADI: ${{ inputs.basladi }}
         run: python3 uyandir.py "$ORTAM" "$BASLADI"
+
+      - name: Hata olursa haber ver
+        if: failure()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: bash haber.sh hata "Instagram botunun çalar saati durdu"
+
+      - name: Düzeldiyse kaydı kapat
+        if: success()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: bash haber.sh duzeldi "Instagram botunun çalar saati durdu"

@@ -9,6 +9,10 @@ on:
     - cron: '43 3 */3 * *'
   workflow_dispatch:
 
+permissions:
+  contents: read
+  issues: write
+
 jobs:
   refresh:
     runs-on: ubuntu-latest
@@ -52,3 +56,15 @@ jobs:
         env:
           FB_TOKEN: ${{ secrets.FB_TOKEN }}
         run: python3 token_store.py fbcheck
+
+      - name: Hata olursa haber ver
+        if: failure()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: bash haber.sh hata "Instagram anahtarı yenilenemedi"
+
+      - name: Düzeldiyse kaydı kapat
+        if: success()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: bash haber.sh duzeldi "Instagram anahtarı yenilenemedi"
