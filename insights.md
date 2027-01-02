@@ -1,18 +1,18 @@
 # @lingoof.app istatistikleri
 
-Güncelleme: 01.01.2027 22:57 (Türkiye saati)
+Güncelleme: 02.01.2027 09:38 (Türkiye saati)
 
 ## Hesap
 
 - Takipçi: 328 · gönderi: 83
-- Son 7 gün: görüntüleme 5.964, erişim 1.938, etkileşim 144, takip 11, takipten çıkma 10, profil linki dokunuşu 0
-- Son 28 gün: görüntüleme 27.046, erişim 11.359, etkileşim 730
+- Son 7 gün: görüntüleme 5.864, erişim 1.842, etkileşim 147, takip 9, takipten çıkma 8, profil linki dokunuşu 0
+- Son 28 gün: görüntüleme 25.034, erişim 10.147, etkileşim 713
 
 ## Son reels (LRS: son 30 reels'e göre; 0 ortalama, + iyi)
 
 | Tarih | # | İlk satır | İzlenme | Erişim | Ort. izlenme | İzlenme oranı | İlk 3 sn kalma | Paylaşım/erişim | Kayıt/erişim | LRS |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-31 20:30 | 214 | [“Nice yıllara!” İngilizcede “To nice years!” değil](https://www.instagram.com/reel/DhnxGnGMNOA/) | 110 | 100 | 1.8 sn | %20,5 | %14,9 | %0,0 | %0,0 | -0.6 |
+| 2026-12-31 20:30 | 214 | [“Nice yıllara!” İngilizcede “To nice years!” değil](https://www.instagram.com/reel/DhnxGnGMNOA/) | 111 | 101 | 1.8 sn | %20,4 | %14,7 | %0,0 | %0,0 | -0.61 |
 | 2026-12-31 19:31 | 194 | [Yeni yıl hedefini Gen Z usulü söyle 🎆 Mutlu yıllar](https://www.instagram.com/reel/DhnqQH9q6nh/) | 281 | 222 | 3.0 sn | %26,9 | %20,9 | %0,0 | %0,9 | 0.04 |
 | 2026-12-30 20:30 | 213 | [“I'm lowkey excited for 2027” ne demek? 🎆](https://www.instagram.com/reel/DhlMUMGoYQW/) | 352 | 286 | 4.2 sn | %44,1 | %37,6 | %0,4 | %0,7 | 0.84 |
 | 2026-12-29 20:31 | 192 | [“Darısı başına” İngilizcede “millet to your head” ](https://www.instagram.com/reel/Dhinij5Kw1C/) | 106 | 94 | 1.8 sn | %20,6 | %14,1 | %0,0 | %1,1 | -0.25 |
@@ -27,15 +27,15 @@ Güncelleme: 01.01.2027 22:57 (Türkiye saati)
 | 2026-12-21 20:32 | 208 | [Arkadaşın yazdı: “Library at 8?” Cevap: “Bet.” 🤝](https://www.instagram.com/reel/DhOBZS0iQbk/) | 75 | 68 | 1.4 sn | %14,8 | %7,1 | %0,0 | %0,0 | -0.88 |
 | 2026-12-21 19:32 | 180 | [“Ev arkadaşım” derken “my home friend” deme 🏠](https://www.instagram.com/reel/DhN6g2hz5Cy/) | 615 | 557 | 2.1 sn | %20,3 | %17,3 | %0,0 | %0,7 | -0.29 |
 | 2026-12-20 20:33 | 207 | [Herkesin önünde düştün, mesajı yanlış gruba attın,](https://www.instagram.com/reel/DhLcqsSTf5-/) | 130 | 112 | 2.6 sn | %28,8 | %22,2 | %0,0 | %0,9 | -0.03 |
-| 2026-12-20 19:33 | 179 | [Londra'da kapıyı tuttun, adam “Cheers!” dedi. Kade](https://www.instagram.com/reel/DhLVzOvzvwV/) | 279 | 222 | 2.5 sn | %27,5 | %16,2 | %0,0 | %0,4 | -0.0 |
+| 2026-12-20 19:33 | 179 | [Londra'da kapıyı tuttun, adam “Cheers!” dedi. Kade](https://www.instagram.com/reel/DhLVzOvzvwV/) | 279 | 222 | 2.5 sn | %27,5 | %16,2 | %0,0 | %0,4 | 0.0 |
 | 2026-12-19 20:32 | 178 | [“Beni gaza getir” İngilizcede nasıl denir? İngiliz](https://www.instagram.com/reel/DhI3yx6hPuG/) | 117 | 100 | 2.6 sn | %30,4 | %28,8 | %0,0 | %1,0 | 0.17 |
 | 2026-12-18 20:32 | 206 | [“Toplantı yapalım mı?” derken “make a meeting” dem](https://www.instagram.com/reel/DhGTBWqufoG/) | 108 | 94 | 1.5 sn | %13,6 | %4,0 | %0,0 | %0,0 | -0.97 |
-| 2026-12-18 19:32 | 176 | [“Cuma'ya kadar gönderir misin?” derken until değil](https://www.instagram.com/reel/DhGMIV0p736/) | 238 | 201 | 2.1 sn | %19,8 | %11,4 | %0,0 | %0,5 | -0.3 |
+| 2026-12-18 19:32 | 176 | [“Cuma'ya kadar gönderir misin?” derken until değil](https://www.instagram.com/reel/DhGMIV0p736/) | 239 | 202 | 2.0 sn | %19,8 | %11,4 | %0,0 | %0,5 | -0.3 |
 | 2026-12-17 20:33 | 175 | [Biri sana “Go touch grass” dediyse bahçeye çağırmı](https://www.instagram.com/reel/DhDuQrIMsIT/) | 1.421 | 1.162 | 5.8 sn | %57,1 | %40,1 | %0,2 | %0,3 | 0.94 |
 | 2026-12-16 20:32 | 205 | [Erasmus'ta Türk gecesi: masada baklava, börek, sar](https://www.instagram.com/reel/DhBJYzjsdRC/) | 129 | 106 | 2.7 sn | %28,9 | %17,8 | %0,0 | %0,0 | -0.28 |
 | 2026-12-16 19:32 | 173 | [E-postada “Per my last email” görürsen teşekkür et](https://www.instagram.com/reel/DhBChtwTfIv/) | 194 | 163 | 1.9 sn | %18,8 | %14,1 | %0,0 | %0,6 | -0.31 |
 | 2026-12-15 22:09 |  | [“İngilizce anlıyorum ama konuşamıyorum” diyenler b](https://www.instagram.com/reel/Dg-vqXno8KQ/) | 1.273 | 1.013 | 2.9 sn | – | %12,9 | %0,5 | %0,4 | 0.11 |
-| 2026-12-15 20:32 | 172 | [“Laf sokmak” İngilizcede “insert a word” değil 😄](https://www.instagram.com/reel/Dg-kndVp8QG/) | 133 | 109 | 2.5 sn | %29,3 | %16,4 | %0,0 | %0,9 | -0.12 |
+| 2026-12-15 20:32 | 172 | [“Laf sokmak” İngilizcede “insert a word” değil 😄](https://www.instagram.com/reel/Dg-kndVp8QG/) | 133 | 109 | 2.5 sn | %29,3 | %16,4 | %0,0 | %0,9 | -0.11 |
 | 2026-12-14 20:33 | 204 | [Geç kaldın, mesaj atıyorsun: “I'm ___ my way!” 🏃](https://www.instagram.com/reel/Dg7_4PGBO8l/) | 108 | 96 | 2.9 sn | %25,5 | %26,5 | %0,0 | %0,0 | -0.19 |
 | 2026-12-14 19:32 | 170 | [FOMO'yu biliyorsun: fear of missing out, bir şeyle](https://www.instagram.com/reel/Dg74-O5shIl/) | 182 | 155 | 2.7 sn | %23,2 | %19,6 | %0,0 | %0,7 | 0.05 |
 | 2026-12-13 20:32 | 203 | [İlk buluşma güzel gidiyordu, sonra ağzı açık yemek](https://www.instagram.com/reel/Dg5bBq-B_Zd/) | 155 | 114 | 5.3 sn | %59,4 | %39,5 | %0,0 | %0,0 | 0.77 |
@@ -47,8 +47,8 @@ Güncelleme: 01.01.2027 22:57 (Türkiye saati)
 
 | Tarih | # | İlk satır | Görüntüleme | Erişim | Kayıt/erişim | Paylaşım/erişim | Takip | Profil ziyareti |
 |---|---|---|---|---|---|---|---|---|
-| 2026-12-31 12:31 | 193 | [Aralık'ta öğrendiğin 5 altın cümle, tek yerde 🏆 Mu](https://www.instagram.com/p/Dhm6QPljUNy/) | 67 | 29 | %3,5 | %0,0 | 0 | 0 |
-| 2026-12-29 12:31 | 191 | [2027 hedefini İngilizce söyle 🎯 5 kalıp, kendi hed](https://www.instagram.com/p/DhhwqYwHTHW/) | 228 | 94 | %0,0 | %0,0 | 0 | 0 |
+| 2026-12-31 12:31 | 193 | [Aralık'ta öğrendiğin 5 altın cümle, tek yerde 🏆 Mu](https://www.instagram.com/p/Dhm6QPljUNy/) | 67 | 30 | %3,3 | %0,0 | 0 | 0 |
+| 2026-12-29 12:31 | 191 | [2027 hedefini İngilizce söyle 🎯 5 kalıp, kendi hed](https://www.instagram.com/p/DhhwqYwHTHW/) | 229 | 96 | %0,0 | %0,0 | 0 | 0 |
 | 2026-12-26 17:49 | 187 | [Yeni yıl mesajını İngilizce ve doğru tonda yaz 🎆](https://www.instagram.com/p/DhamwfGFM82/) | 145 | 59 | %0,0 | %0,0 | 0 | 0 |
 | 2026-12-22 12:32 | 181 | [“SS at”, “konum at”, “ses at”... Her gün dediğimiz](https://www.instagram.com/p/DhPvT9JFMTh/) | 192 | 69 | %1,5 | %0,0 | 0 | 0 |
 | 2026-12-19 12:32 | 177 | [Erasmus 2027–28 başvuru dönemi birçok üniversitede](https://www.instagram.com/p/DhIA8KMmqzY/) | 1.415 | 950 | %1,2 | %0,6 | 0 | 5 |
